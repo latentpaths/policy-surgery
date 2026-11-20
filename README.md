@@ -4,7 +4,7 @@ A frozen GPT-OSS-120B edits a pretrained LunarLander PPO actor after its dynamic
 change. The edited policy runs alone, with no gradient updates or LLM calls during
 deployment. Inspired by [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/).
 
-[Article and demos](https://www.latentpaths.com/writings/policy-surgery) · [Attribution and terms](NOTICE.md)
+[Article](https://www.latentpaths.com/writings/policy-surgery) · [Terms](NOTICE.md)
 
 ## Reproduce
 
@@ -109,9 +109,9 @@ seeds are not independent replications across policies.
 Exact settings, prompts, edits, decisions, and episodes live in `results/`.
 `results/provenance/` preserves source bytes authenticated by the acquisition
 manifest. Historical reports describe earlier campaigns and retain their original names
-and conclusions: [initial completion analysis](results/REPORT.md),
-[matched objective campaign](results/control-objective-comparison-v1/REPORT.md),
-and [independent approval and final test](results/control-objective-comparison-gate-v1/REPORT.md).
+and conclusions: [Completion analysis](results/REPORT.md),
+[Objective campaign](results/control-objective-comparison-v1/REPORT.md),
+and [Approval and final test](results/control-objective-comparison-gate-v1/REPORT.md).
 Use the results above and `policy-surgery reproduce` for the current account.
 
 ### Retained article artifacts
@@ -119,7 +119,7 @@ Use the results above and `policy-surgery reproduce` for the current account.
 [`article-assets/`](docs/article-assets/) preserves the editable
 [completion-effects](docs/article-assets/completion-effects.svg) and
 [paired-outcomes](docs/article-assets/paired-outcomes.svg) figures, plus the
-[seed-1000 reversal replay metadata](docs/article-assets/reversal-llm.json) used by the
+[Reversal replay](docs/article-assets/reversal-llm.json) used by the
 website's two-policy demo. These exact exports were moved from the website on
 10 November 2026. The JSON records both actor hashes and episode traces; it is
 an illustrative replay, separate from the 256-start evaluation. Regenerated
