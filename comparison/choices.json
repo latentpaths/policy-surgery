@@ -1,0 +1,1091 @@
+{
+  "weak_main": {
+    "gpt": {
+      "base": [
+        51,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "increase_main_and_vert_vel",
+          "changed": 52,
+          "nominal": 53,
+          "digest": "e3b20a252d696f11fa19bccc63cb2e3c1fba8f945442f7bfa8d50c9014d7cd27",
+          "pick": 1
+        },
+        {
+          "slot": 2,
+          "name": "stronger_main_input_and_output",
+          "error": "Expected 64 finite numbers with magnitude <= 20",
+          "pick": 1
+        },
+        {
+          "slot": 3,
+          "name": "scale_vert_height_main",
+          "error": "Expected 64 finite numbers with magnitude <= 20",
+          "pick": 1
+        },
+        {
+          "slot": 4,
+          "name": "enhanced_main_scaling",
+          "changed": 55,
+          "nominal": 59,
+          "digest": "399f9ddc18b6b282422c03290840861fe5d99aa3a9c2fe91bfe231ddf0e2dbf9",
+          "pick": 4
+        },
+        {
+          "slot": 5,
+          "name": "aggressive_main_scaling",
+          "changed": 53,
+          "nominal": 57,
+          "digest": "962bc4d3b187930f3d388e8d0e6517c2966fdbd2dca623a9e863750f1d1be9cf",
+          "pick": 4
+        },
+        {
+          "slot": 6,
+          "name": "moderate_precision_adjust",
+          "changed": 47,
+          "nominal": 51,
+          "digest": "87f17479ab6d4fba2afed72ba24aaeb37833f9ed0a4fe359b0dc9a1c8ad5a2f2",
+          "pick": 4
+        },
+        {
+          "slot": 7,
+          "name": "precision_side_main_boost",
+          "changed": 48,
+          "nominal": 51,
+          "digest": "0f920ba097264f7f6a585636d274678ed0b497b6ab5e7cf5561436e76e930303",
+          "pick": 4
+        },
+        {
+          "slot": 8,
+          "name": "balanced_main_side_boost",
+          "changed": 44,
+          "nominal": 44,
+          "digest": "a3bc2ac4d4aaa09ee94e4f538dd81b346fb5022d073b30b7c9eaf91b383654ef",
+          "pick": 4
+        },
+        {
+          "slot": 9,
+          "name": "moderate_main_boost",
+          "changed": 49,
+          "nominal": 53,
+          "digest": "c0da00ea7344d35850fa44baff3759cc6956cc16f02b63b259333884cfbeb0c3",
+          "pick": 4
+        },
+        {
+          "slot": 10,
+          "name": "precise_control_modest",
+          "changed": 46,
+          "nominal": 52,
+          "digest": "d793490058c895e4b545999f27a8ffe10b1caa2bf3e17c2e129d6bf79aeb8494",
+          "pick": 4
+        },
+        {
+          "slot": 11,
+          "name": "subtle_main_side_adjust",
+          "changed": 53,
+          "nominal": 52,
+          "digest": "614dc95f7b8373ca8802e1d91dae79206fcc1b8cb096cb44541abbdaad80c6e0",
+          "pick": 4
+        },
+        {
+          "slot": 12,
+          "name": "balanced_modest_adjust",
+          "changed": 55,
+          "nominal": 56,
+          "digest": "e978e087c5edfec80b1bcf568039d9d7d8964d034aae29487faf3c80c7131058",
+          "pick": 4
+        }
+      ],
+      "ops": {
+        "1": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.0,
+              1.0,
+              1.0,
+              1.5,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "op": "output_affine",
+            "scale": [
+              1.0,
+              1.0,
+              1.2,
+              1.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.1,
+              0.0
+            ],
+            "permutation": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "4": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.0,
+              1.5,
+              1.2,
+              2.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "op": "output_affine",
+            "scale": [
+              1.0,
+              0.9,
+              1.5,
+              0.9
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.2,
+              0.0
+            ],
+            "permutation": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "op": "hidden_scale",
+            "layer": 2,
+            "scale": [
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        ]
+      }
+    },
+    "flash": {
+      "base": [
+        51,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "main_bias_plus",
+          "changed": 54,
+          "nominal": 54,
+          "digest": "250334dae2a290043190e886a35284fc4531a206f4ff7bdedd48efe8c732e69a",
+          "pick": 1
+        },
+        {
+          "slot": 2,
+          "name": "main_bias_stronger",
+          "changed": 50,
+          "nominal": 54,
+          "digest": "3057710ad2506103a0ae55626a31bc2048fe7acd53da527c7721354c705c28a0",
+          "pick": 1
+        },
+        {
+          "slot": 3,
+          "name": "contact_side_gate",
+          "changed": 57,
+          "nominal": 55,
+          "digest": "b500f9f423219518cf048687cd85c2383ef157ee1ba2b8ebfa1e5f5b7af44a21",
+          "pick": 3
+        },
+        {
+          "slot": 4,
+          "name": "contact_gate_main_bias",
+          "changed": 54,
+          "nominal": 54,
+          "digest": "819fd9a471eb93888a8a55923a21ab3cd919f3d49b8a54e7052708d694cc055c",
+          "pick": 3
+        },
+        {
+          "slot": 5,
+          "name": "contact_gate_strong",
+          "changed": 56,
+          "nominal": 55,
+          "digest": "19fe959ead55791605290fcdf14bf29d68e81e27ad3f7ad1658763a4f4fd5ecc",
+          "pick": 3
+        },
+        {
+          "slot": 6,
+          "name": "two_leg_side_gate",
+          "changed": 35,
+          "nominal": 41,
+          "digest": "fd1ca0f7131cf47d02efa8516423673a6e58130411b6bf01a937e5698ad75bc5",
+          "pick": 3
+        },
+        {
+          "slot": 7,
+          "name": "main_gain_x1_3",
+          "changed": 55,
+          "nominal": 58,
+          "digest": "f530bf4418beb69e1f028071ed62d50ee4e950fecd459259bf58b35572f25304",
+          "pick": 3
+        },
+        {
+          "slot": 8,
+          "name": "gate_plus_main_gain",
+          "changed": 53,
+          "nominal": 57,
+          "digest": "3fbc5313c5a9ec532d1bcaa9bae935c092bd4db0723075143be2d7eba3f96de8",
+          "pick": 3
+        },
+        {
+          "slot": 9,
+          "name": "gate_plus_dive_brake",
+          "changed": 1,
+          "nominal": 0,
+          "digest": "07de9ef972e90e27c6c7102a6753c69a2560aa9dd14c90290d385c636bcbbbe5",
+          "pick": 3
+        },
+        {
+          "slot": 10,
+          "name": "opposite_side_contact_veto",
+          "changed": 53,
+          "nominal": 51,
+          "digest": "609447d9e66452fe16d96b163fa2ac9172cfa50506ffea8cab8ede16cd4c276e",
+          "pick": 3
+        },
+        {
+          "slot": 11,
+          "name": "gate_plus_terminal_brake",
+          "changed": 11,
+          "nominal": 7,
+          "digest": "12e66bff4e91a06fc8a7ed03a96f4d69a886a99a8de0ae6fa8f2a2a249672354",
+          "pick": 3
+        },
+        {
+          "slot": 12,
+          "name": "gate_plus_bias",
+          "changed": 54,
+          "nominal": 57,
+          "digest": "1e59c0f652a237f1ea5ac7ab9f458d3bfb35c7a9171e04e6f02d41249291da1b",
+          "pick": 3
+        }
+      ],
+      "ops": {
+        "1": [
+          {
+            "op": "set",
+            "edits": [
+              {
+                "tensor": "b3",
+                "index": [
+                  2
+                ],
+                "value": 0.08
+              }
+            ]
+          }
+        ],
+        "3": [
+          {
+            "op": "set",
+            "edits": [
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  0
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  1
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  2
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  3
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  4
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  5
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  6
+                ],
+                "value": -3.0
+              },
+              {
+                "tensor": "w1",
+                "index": [
+                  63,
+                  7
+                ],
+                "value": -3.0
+              },
+              {
+                "tensor": "b1",
+                "index": [
+                  63
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w3",
+                "index": [
+                  0,
+                  63
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w3",
+                "index": [
+                  1,
+                  63
+                ],
+                "value": 1.5
+              },
+              {
+                "tensor": "w3",
+                "index": [
+                  2,
+                  63
+                ],
+                "value": 0.0
+              },
+              {
+                "tensor": "w3",
+                "index": [
+                  3,
+                  63
+                ],
+                "value": 1.5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "crosswind": {
+    "gpt": {
+      "base": [
+        5,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "scale_horiz_inputs",
+          "changed": 11,
+          "nominal": 63,
+          "digest": "374a7e7a59bc490747c2fbadfb1776c3acf72e1207c1838bee993dc5839d5d33",
+          "pick": 1
+        },
+        {
+          "slot": 2,
+          "name": "scale_all_horiz_attitude",
+          "changed": 4,
+          "nominal": 56,
+          "digest": "cca10d701c2b6fad36ada71be48a193beae07fd55d8004f0d41301c94f3278b0",
+          "pick": 1
+        },
+        {
+          "slot": 3,
+          "name": "scale_horiz_inputs_3x",
+          "changed": 11,
+          "nominal": 51,
+          "digest": "3cc6a9e2372c063d13c8f3e8925d1e899d4508d00c00d5c9ff2e8534e9ba71bd",
+          "pick": 1
+        },
+        {
+          "slot": 4,
+          "name": "input_scale2_output_sidebias",
+          "changed": 10,
+          "nominal": 63,
+          "digest": "9e71cf6eb149e122c18254e26e9c75f070b4674a2a85ec4a7a7cbd357f52df37",
+          "pick": 1
+        },
+        {
+          "slot": 5,
+          "name": "input_scale2_angle1.2_output_sidebias",
+          "changed": 7,
+          "nominal": 64,
+          "digest": "b22dcefbb9eead0941deadfb4a2b4b61f2ec881906fb847c3498545fd949ede6",
+          "pick": 1
+        },
+        {
+          "slot": 6,
+          "name": "input_scale2.5_2.5_vert1.2_output_sidebias1.4",
+          "changed": 11,
+          "nominal": 61,
+          "digest": "94dbea7d279f9acdaa8449799a814340058d7a35e125d7d874379b67df9f1fd5",
+          "pick": 1
+        },
+        {
+          "slot": 7,
+          "name": "input_scale2_vert1.2_angle1.5_output_sidebias1.5",
+          "changed": 6,
+          "nominal": 59,
+          "digest": "41e83be5c4640a46edc4cc7a2963058187b309174f39616645f2692c58f1965f",
+          "pick": 1
+        },
+        {
+          "slot": 8,
+          "name": "input_scale2.5_2.5_vert1.2_angle1.2_output_sidebias1.6",
+          "changed": 10,
+          "nominal": 51,
+          "digest": "139aa3c476dffa9e032452df0344cbb46595e85c4cd669f7223c5c1c159f9090",
+          "pick": 1
+        },
+        {
+          "slot": 9,
+          "name": "input_scale3_hv3_vert1.2_angle1.2_output_sidebias1.6_main1.2",
+          "changed": 5,
+          "nominal": 52,
+          "digest": "5ceccbb138b32e4e3c8edd3092f6d4f6cd57223028f8684c0456b906e50413d2",
+          "pick": 1
+        },
+        {
+          "slot": 10,
+          "name": "scale3_hv3_vert1.2_output_sidebias1.3_main1.2",
+          "changed": 9,
+          "nominal": 55,
+          "digest": "ebbfe87d1cc35e7e3fc3b50dd4e4866362b02e8ae82f880b683685433a5dbe22",
+          "pick": 1
+        },
+        {
+          "slot": 11,
+          "name": "scale3_hv3_vert1.2_output_sidebias1.6",
+          "changed": 6,
+          "nominal": 49,
+          "digest": "df1a667ee05b8ad90cc5a2151175da50f08ab8635574cee888e32451bf975715",
+          "pick": 1
+        },
+        {
+          "slot": 12,
+          "name": "scale2_hv2_output_sidebias1.5",
+          "changed": 9,
+          "nominal": 61,
+          "digest": "b703b41813a6fe8273fac93a8ad2440b3790fdae6e435195dba647b52fdf0fca",
+          "pick": 1
+        }
+      ],
+      "ops": {
+        "1": [
+          {
+            "op": "input_affine",
+            "scale": [
+              2.0,
+              1.0,
+              2.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    "flash": {
+      "base": [
+        5,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "amplify_lateral_attitude",
+          "changed": 6,
+          "nominal": 53,
+          "digest": "cd5e998b252dd0768638bc7be6540d03840bd91aa7fe1a3165a49e7ca8ae62ac",
+          "pick": 1
+        },
+        {
+          "slot": 2,
+          "name": "strong_lateral_correction",
+          "changed": 6,
+          "nominal": 56,
+          "digest": "3d53ecef528e31a48ffdb02325708a4041aad146833532973dc41edd7b842a86",
+          "pick": 2
+        },
+        {
+          "slot": 3,
+          "name": "downwind_trim_and_touchdown_gain",
+          "changed": 9,
+          "nominal": 17,
+          "digest": "219bcc73ecd053f0db4917a6294f9523ce4ff376720068c84b1a7506c783c67a",
+          "pick": 2
+        },
+        {
+          "slot": 4,
+          "name": "input_trim_only_moderate",
+          "changed": 5,
+          "nominal": 56,
+          "digest": "03b04c4e58d7d8406fe57558da0269cf81a20b23c38f3b0dc0aec0425a7b90de",
+          "pick": 2
+        },
+        {
+          "slot": 5,
+          "name": "input_trim_mild_main_bias",
+          "changed": 10,
+          "nominal": 18,
+          "digest": "c11d9d973f1f0f2391873d5c221c2c1aa7ee618df75afc46ec9ddb50bfe20057",
+          "pick": 2
+        },
+        {
+          "slot": 6,
+          "name": "strong_trim_no_main_bias",
+          "changed": 8,
+          "nominal": 22,
+          "digest": "36a8ead33a3f18315c75c3d6a21cce7f7b22054603e7f8ee36450d4dc9530591",
+          "pick": 2
+        },
+        {
+          "slot": 7,
+          "name": "moderate_trim_mild_main_boost",
+          "changed": 3,
+          "nominal": 52,
+          "digest": "5d4f697da79ae8a12e4dbd113d97bb79deedb9a5c942189071d81d7d447d99d5",
+          "pick": 2
+        },
+        {
+          "slot": 8,
+          "name": "lateral_braking_plus_touchdown_trim",
+          "changed": 7,
+          "nominal": 58,
+          "digest": "3cc49e4aac98b8052fa4d68f36693e52f0d86304ca8484691e392e10acbcd2c8",
+          "pick": 8
+        },
+        {
+          "slot": 9,
+          "name": "candidate7_side_gain",
+          "changed": 12,
+          "nominal": 58,
+          "digest": "6f52f7cec1beca522f317692f1c7538c783bebae819d6b8f57e9619df77ed33a",
+          "pick": 9
+        },
+        {
+          "slot": 10,
+          "name": "candidate7_strong_side_gain",
+          "changed": 5,
+          "nominal": 56,
+          "digest": "fdc748c0cae211b128cb8df78c596df527680e6500d7ac5a74b7755ffc9bb63d",
+          "pick": 9
+        },
+        {
+          "slot": 11,
+          "name": "candidate8_stronger_attitude",
+          "changed": 7,
+          "nominal": 58,
+          "digest": "6b20b726750916a85e9cac67e9816f9adea54a113ebe1e12b6989bfadc0ba59b",
+          "pick": 9
+        },
+        {
+          "slot": 12,
+          "name": "candidate8_side_gain_1.4",
+          "changed": 6,
+          "nominal": 56,
+          "digest": "79ba85d60d3196f092b46ae420ba7881236e69bc15d29dca8b999f7d2e0b132e",
+          "pick": 9
+        }
+      ],
+      "ops": {
+        "1": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.25,
+              1.0,
+              1.5,
+              1.0,
+              1.25,
+              1.5,
+              1.0,
+              1.0
+            ],
+            "offset": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "2": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.4,
+              1.0,
+              1.8,
+              1.0,
+              1.35,
+              1.8,
+              1.25,
+              1.25
+            ],
+            "offset": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "8": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.3,
+              1.0,
+              1.6,
+              1.0,
+              1.3,
+              1.6,
+              1.0,
+              1.0
+            ],
+            "offset": [
+              0.02,
+              0,
+              0,
+              0,
+              -0.02,
+              -0.02,
+              0,
+              0
+            ]
+          }
+        ],
+        "9": [
+          {
+            "op": "input_affine",
+            "scale": [
+              1.3,
+              1.0,
+              1.6,
+              1.0,
+              1.3,
+              1.6,
+              1.0,
+              1.0
+            ],
+            "offset": [
+              0.02,
+              0,
+              0,
+              0,
+              -0.02,
+              -0.02,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "output_affine",
+            "scale": [
+              1.0,
+              1.35,
+              1.0,
+              1.35
+            ],
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "permutation": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "compound": {
+    "gpt": {
+      "base": [
+        3,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "bias_main_up",
+          "changed": 1,
+          "nominal": 56,
+          "digest": "41e25f720d0f107947e605a051ad82289c803963c173e4ee269c39652104352e",
+          "pick": 0
+        },
+        {
+          "slot": 2,
+          "name": "scale_hv_vv",
+          "changed": 3,
+          "nominal": 56,
+          "digest": "a2701c4d9b0bfed5aea03f4dfbf450117797220fa1af1d661b26058b9847a18b",
+          "pick": 0
+        },
+        {
+          "slot": 3,
+          "name": "bias_main_up_0.5",
+          "changed": 0,
+          "nominal": 55,
+          "digest": "009ca0c9befc891b84247b47c7226195c1a805dbee2b6f1ab1e32a1c6401a466",
+          "pick": 0
+        },
+        {
+          "slot": 4,
+          "name": "scale_inputs_more",
+          "changed": 1,
+          "nominal": 63,
+          "digest": "4af2d577f814cf2d00fe83a872332b6d31d7f577118caff5db222a22f8800ca5",
+          "pick": 0
+        },
+        {
+          "slot": 5,
+          "name": "side_thruster_amplify",
+          "changed": 2,
+          "nominal": 52,
+          "digest": "36889bec6b1ebcbbd98f54fe5d15095913ecdf3fdbf6108121bb0876e495cab9",
+          "pick": 0
+        },
+        {
+          "slot": 6,
+          "name": "side_thruster_amp_main_bias",
+          "changed": 2,
+          "nominal": 54,
+          "digest": "bd1ab59628302a730e6bcadb5abcc78d37ea34ae93fa0587d5808403427dcaf3",
+          "pick": 0
+        },
+        {
+          "slot": 7,
+          "name": "output_scale_balanced",
+          "changed": 0,
+          "nominal": 1,
+          "digest": "99eb30fba45c5dbf80db9d2747b47846fa1b5cfc39854ddfe894a28cdb595198",
+          "pick": 0
+        },
+        {
+          "slot": 8,
+          "name": "input_scale_hv_av",
+          "changed": 1,
+          "nominal": 52,
+          "digest": "a671ce033cb6def4cb203a5c595a350b6d72f97037dd4c77f66e1de0aa31ec05",
+          "pick": 0
+        },
+        {
+          "slot": 9,
+          "name": "side_main_amp_offset1",
+          "changed": 2,
+          "nominal": 44,
+          "digest": "c052a3b0a0b2e3404fd53ff122a6d0f6a1e6189e5156977671399e0770ec2b85",
+          "pick": 0
+        },
+        {
+          "slot": 10,
+          "name": "biases_thrusters_main",
+          "changed": 1,
+          "nominal": 47,
+          "digest": "5748f130cbff3aff2b62ad9a8b0b83b8002f7d35291bd2a256da68ca5bd6a594",
+          "pick": 0
+        },
+        {
+          "slot": 11,
+          "name": "biases_thrusters_main_offset",
+          "changed": 1,
+          "nominal": 1,
+          "digest": "7245f27e11ca5a94d1af261e207478e8fdf150f4461a4184904c2e2a9865788b",
+          "pick": 0
+        },
+        {
+          "slot": 12,
+          "name": "input_scale_x_hv_av_bias_main",
+          "changed": 0,
+          "nominal": 39,
+          "digest": "ffe25b637998ca54becefd373180b4f44f2271047c6eb1b78428cc2027eb4c1b",
+          "pick": 0
+        }
+      ],
+      "ops": {}
+    },
+    "flash": {
+      "base": [
+        3,
+        56
+      ],
+      "steps": [
+        {
+          "slot": 1,
+          "name": "angle_gain",
+          "changed": 3,
+          "nominal": 19,
+          "digest": "222424f890bf067a29966c7ccdacb3fe6004dd757ddaa0d6acf0cf1dd3560be3",
+          "pick": 0
+        },
+        {
+          "slot": 2,
+          "name": "wind_drift_gain",
+          "changed": 1,
+          "nominal": 62,
+          "digest": "90062c1d6179d8a4d0a1ca45e382de26bd734e07993e89cfa24c0c663ce8dc17",
+          "pick": 0
+        },
+        {
+          "slot": 3,
+          "name": "mod_angular_gain",
+          "changed": 3,
+          "nominal": 37,
+          "digest": "22798f093a7dd4366006e8407dc7f9cfa88a78d67ffa1f9a1969bf842df4eba8",
+          "pick": 0
+        },
+        {
+          "slot": 4,
+          "name": "brake_lateral_mid",
+          "changed": 3,
+          "nominal": 63,
+          "digest": "93dc538cc88de21dbdabff9b2ea216b13b59a48f84979bcdabfd9d18efd0ae63",
+          "pick": 4
+        },
+        {
+          "slot": 5,
+          "name": "cand_lat_main_bias",
+          "changed": 0,
+          "nominal": 49,
+          "digest": "795e5c256255f4574c96cdfb7dcfc293ca4ed32e7ac27547496f4000a2807464",
+          "pick": 4
+        },
+        {
+          "slot": 6,
+          "name": "lat_gain_ang_damp",
+          "changed": 2,
+          "nominal": 63,
+          "digest": "79fedad4258369456593df0e516f5781375d5e35fbbb471c8dfb7aabb46177e2",
+          "pick": 4
+        },
+        {
+          "slot": 7,
+          "name": "x_ang_mid",
+          "changed": 2,
+          "nominal": 64,
+          "digest": "a1a990d480e508e776085eba15ec509ca41f8de2d870c2054c282187323ae994",
+          "pick": 4
+        },
+        {
+          "slot": 8,
+          "name": "cand5_angle",
+          "changed": 1,
+          "nominal": 64,
+          "digest": "7ef8ce70568130dd725e48d56cf3fd63ee6261309f9c42b39aed5c8055ffb04b",
+          "pick": 4
+        },
+        {
+          "slot": 9,
+          "name": "cand5_angvel_more",
+          "changed": 4,
+          "nominal": 59,
+          "digest": "cda704c4849c191f80729d7759eb2c1b88ec44f186c5914e714d62bc833ad6a8",
+          "pick": 9
+        },
+        {
+          "slot": 10,
+          "name": "cand6_mainbias",
+          "changed": 1,
+          "nominal": 64,
+          "digest": "a189a933aaa3132869ccaf050b35d615134331046c0feb51ad02042d8cff593a",
+          "pick": 9
+        },
+        {
+          "slot": 11,
+          "name": "cand8_vx_more",
+          "changed": 0,
+          "nominal": 60,
+          "digest": "3e5b9a51952639122afa36af7e1614273f6b03287a792fbe09c85e995acbd290",
+          "pick": 9
+        },
+        {
+          "slot": 12,
+          "name": "cand8_angvel_32",
+          "changed": 3,
+          "nominal": 57,
+          "digest": "08ecd8d3e9c3d5a470126c36ebf85128fb7d9ccf5ff1ecff8d25cf7562af79e4",
+          "pick": 9
+        }
+      ],
+      "ops": {
+        "4": [
+          {
+            "op": "input_affine",
+            "scale": [
+              2.6,
+              1.0,
+              2.2,
+              1.5,
+              1.5,
+              1.3,
+              1.0,
+              1.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "9": [
+          {
+            "op": "input_affine",
+            "scale": [
+              3.0,
+              1.0,
+              2.5,
+              1.0,
+              1.0,
+              2.5,
+              1.0,
+              1.0
+            ],
+            "offset": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
