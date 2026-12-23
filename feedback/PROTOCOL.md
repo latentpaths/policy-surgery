@@ -5,3 +5,7 @@ Before live calls, fix a paired, three-round experiment for GPT-OSS-120B, Naive-
 Use the same actor and physics as the earlier study, the same paired development seeds 50000–50063, and the same selection rule. Allow at most three fewer normal successes than the original. Maximize changed landings, then normal landings, then prefer earlier proposals including the base at slot zero. Lock all picks before new test seeds 920000–921023. Evaluate each distinct selected actor on the changed and original dynamics. Original is always eligible.
 
 Primary contrast: paired feedback minus blind success in percentage points, averaging repeats within each model and environment and weighting model/environment cells equally. Report raw per-draw counts, per-condition means, nominal retention and variation across runs. No ranking claims. Episode uncertainty is conditional on sampled searches. Repeats share a development set. Earlier single-turn interactive searches are separate from this comparison.
+
+## Pre-evaluation amendment
+
+Four of five initial Flash calls exhausted 8192 tokens without a single output character. Discard the pilot before scoring any policies. Raise the generation ceiling to 32768 for all calls, keep the same temperature and number of valid batches, and log all format failures. No scoring feedback for retries. Launch the two branches independently after the shared first call.
