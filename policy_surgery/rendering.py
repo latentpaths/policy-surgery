@@ -13,6 +13,21 @@ from policy_surgery.world import CONDITIONS, episode
 from .io import write_json
 
 
+def panel_frame(episodes, labels, index):
+    canvas = Image.new("RGB", (600 * len(labels), 464), "black")
+    draw = ImageDraw.Draw(canvas)
+    font = ImageFont.load_default(size=32)
+    for i, (ep, label) in enumerate(zip(episodes, labels, strict=True)):
+        x = i * 600
+        draw.text((x + 300, 38), label, font=font, fill="#f2eddf", anchor="mm")
+        frames = ep["frames"]
+        image = Image.fromarray(frames[min(index, len(frames) - 1)])
+        canvas.paste(image.resize((600, 400)), (x, 64))
+        if i:
+            draw.line((x, 0, x, 464), fill="#474740", width=2)
+    return canvas
+
+
 def render(root, gate, condition, destination=None):
     protocol = campaign.read_protocol(root)
     gp = acceptance.protocol(gate)
@@ -66,55 +81,11 @@ def render(root, gate, condition, destination=None):
     if output.exists():
         raise FileExistsError("Video exists; preserve it")
     output.mkdir(parents=True)
-    width, height = 1920, 800
-    font = lambda size: ImageFont.load_default(size=size)
-    colors = ["#c6cbd6", "#f0c371", "#76d9bb"]
 
     def frame(index):
-        canvas = Image.new("RGB", (width, height), "#101725")
-        draw = ImageDraw.Draw(canvas)
-        draw.text(
-            (32, 20), f"Weight editing: {condition.replace('_', ' ')}", font=font(40), fill="white"
-        )
-        draw.text(
-            (32, 78),
-            "Same starting state. Frozen GPT-OSS-120B. Direct controller-weight edits.",
-            font=font(25),
-            fill="#b7c2d0",
-        )
-        for i, (ep, detail) in enumerate(zip(episodes, details, strict=True)):
-            x = 20 + 640 * i
-            draw.text((x + 10, 137), detail["label"], font=font(28), fill=colors[i])
-            picture = Image.fromarray(ep["frames"][min(index, len(ep["frames"]) - 1)])
-            canvas.paste(picture.resize((600, 400)), (x, 185))
-            draw.text((x + 10, 603), detail["status"], font=font(21), fill=colors[i])
-            if index >= len(ep["frames"]) - 1:
-                draw.text(
-                    (x + 10, 645),
-                    "HELIPAD COMPLETE" if ep["goal_success"] else "HELIPAD INCOMPLETE",
-                    font=font(25),
-                    fill=colors[i],
-                )
-                draw.text(
-                    (x + 10, 683),
-                    f"Episode reward: {ep['return']:.1f}",
-                    font=font(23),
-                    fill="white",
-                )
-        draw.text(
-            (32, 740),
-            f"Fixed seed {seed}; search seed 0; proposals selected on development data only.",
-            font=font(23),
-            fill="#b7c2d0",
-        )
-        draw.text(
-            (32, 772),
-            "Illustration only. Unapproved proposals are not deployed. Aggregate results: REPORT.md.",
-            font=font(19),
-            fill="#b7c2d0",
-        )
-        return canvas
+        return panel_frame(episodes, ["Original", "Return", "Success"], index)
 
+    width, height = frame(0).size
     count = max(len(e["frames"]) for e in episodes)
     frame(count - 1).save(output / "poster.png")
     command = [
@@ -172,51 +143,11 @@ def render_reversal(destination):
     episodes = [episode(m, CONDITIONS["mirrored_thrusters"], 1000, render=True) for m in models]
     out = Path(destination) / "reversal"
     out.mkdir(parents=True, exist_ok=False)
-    width, height = 1280, 720
-    font = lambda n: ImageFont.load_default(size=n)
 
     def frame(index):
-        canvas = Image.new("RGB", (width, height), "#101725")
-        d = ImageDraw.Draw(canvas)
-        d.text(
-            (32, 22),
-            "Reversed thrusters: original vs LLM-edited policy",
-            font=font(35),
-            fill="#f3f6f8",
-        )
-        d.text(
-            (32, 77),
-            "GPT-OSS-120B swaps the side-engine output rows and biases.",
-            font=font(23),
-            fill="#b7c2d0",
-        )
-        for i, (ep, label, color) in enumerate(
-            zip(
-                episodes,
-                ["Original policy", "LLM-edited policy"],
-                ["#abb8c4", "#71d2b5"],
-                strict=True,
-            )
-        ):
-            x = 24 + 640 * i
-            d.text((x, 130), label, font=font(28), fill=color)
-            img = Image.fromarray(ep["frames"][min(index, len(ep["frames"]) - 1)])
-            canvas.paste(img.resize((600, 400)), (x, 180))
-            if index >= len(ep["frames"]) - 1:
-                d.text(
-                    (x, 600),
-                    "Successful landing" if ep["goal_success"] else "Landing failed",
-                    font=font(25),
-                    fill=color,
-                )
-        d.text(
-            (32, 657),
-            "Fixed replay seed 1000. Aggregate success uses 256 separate episodes.",
-            font=font(21),
-            fill="#b7c2d0",
-        )
-        return canvas
+        return panel_frame(episodes, ["Original", "Edited"], index)
 
+    width, height = frame(0).size
     count = max(len(e["frames"]) for e in episodes)
     frame(count - 1).save(out / "reversal-llm.png")
     cmd = [
