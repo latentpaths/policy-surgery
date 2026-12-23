@@ -1,12 +1,46 @@
 # Policy Surgery
 
-A frozen GPT-OSS-120B edits a pretrained LunarLander PPO actor after its dynamics
-change. The edited policy runs alone, with no gradient updates or LLM calls during
-deployment. Inspired by [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/).
+How much do eleven more experiments buy? GPT-OSS-120B and Naive-N0.5-Flash each proposed twelve edits to the same pretrained LunarLander PPO actor per environment. Both could inspect tensor rows and see rollout feedback. The actor flies alone.
 
-[Article](https://www.latentpaths.com/writings/policy-surgery) · [Terms](NOTICE.md)
+[Analysis plan](comparison/PROTOCOL.md) · [Frozen selections](comparison/choices.json) · [Paired episodes](comparison/episodes.json) · [Intervals](comparison/summary.json) · [Terms](NOTICE.md)
 
-[Follow-up with N0.5 Flash](flash/README.md) covers the original interactive search with Flash, a separate batched run and crosswind ablations. The original results below are unchanged.
+Each arrow compares the actor selected after one proposal with the actor selected after twelve. Each count uses the same 1,024 new test seeds.
+
+| Environment | Original | GPT-OSS-120B | N0.5 Flash |
+| --- | ---: | ---: | ---: |
+| Crosswind | 63 | 129 → 129 | 57 → 104 |
+| Reduced thrust | 810 | 805 → 875 | 804 → 853 |
+| Combined | 34 | 34 → 34 | 34 → 29 |
+
+The crosswind policies illustrate two different outcomes. Flash gained 47 landings over its first edit. GPT-OSS found its strongest eligible development candidate on the first try. One search per editor and environment cannot rank models reliably. The original idea comes from [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/).
+
+## Reproduce the comparison
+
+Run from the repository root with Python 3.12 and uv. Downloading the pinned actor requires network access. Replaying saved editor turns requires no API credentials. Use a fresh output directory.
+
+```sh
+uv sync --frozen --extra weights
+uv run --extra weights policy-surgery weights
+uv run python -m flash.interactive output/search-replay
+uv run python -m comparison.run freeze output/matched output/search-replay
+cmp comparison/choices.json output/matched/choices.json
+uv run python -m comparison.run test output/matched
+cmp comparison/episodes.json output/matched/episodes.json
+cmp comparison/summary.json output/matched/summary.json
+uv run python -m flash.contact output/search-replay
+uv run python -m comparison.export output/article
+```
+
+The freeze step checks all 72 proposals against the [GPT-OSS transcripts](results/control-objective-comparison-v1/search/) and [Flash responses](flash/records/interactive/) and checks each valid actor digest. Two invalid GPT-OSS edits consumed slots. The evaluation stores one success indicator per seed in ascending order under changed and normal dynamics. The export command uses ffmpeg and the retained records. It selects the first crosswind episode for each editor where only that editor’s policy landed.
+
+NaiveAI paid for the collaboration and supplied Flash API credits.
+
+## Earlier experiments
+
+The [original deployment study](results/REPORT.md) and [Flash interface experiments](flash/README.md) used separate approval rules. The comparison above evaluates the search paths directly.
+
+<details>
+<summary>Original deployment results, reproduction and research tools</summary>
 
 ## Reproduce
 
@@ -164,3 +198,5 @@ and [CITATION.cff](CITATION.cff).
 ```
 
 <!-- END generated citations -->
+
+</details>
