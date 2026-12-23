@@ -125,6 +125,12 @@ def report(plan, data):
             "losses": int((delta < 0).sum()),
         }
     result["mean_pp"] = float(np.mean([v["gain_pp"] for v in result["models"].values()]))
+    # Exploratory sensitivity check, conditional on these test starts.
+    cells = np.array([cell for row in by_model.values() for cell in row.values()])
+    delta = (cells[:, :, 1] - cells[:, :, 0]) * 100 / N
+    indices = np.random.default_rng(912).integers(0, 3, (20000, *delta.shape))
+    estimates = delta[np.arange(len(delta))[:, None], indices].mean(axis=(1, 2))
+    result["repeat_interval_pp"] = np.quantile(estimates, [0.025, 0.975]).tolist()
     return result
 
 

@@ -1,5 +1,20 @@
 # Policy Surgery
 
+Does seeing earlier rollout scores help a language model repair a LunarLander PPO actor? I gave four editors twelve proposal slots each, with and without feedback, across three changes in physics. Each pairing shared the first four proposals. I ran three pairs per model and condition, then tested the frozen selections on 1,024 new episode seeds.
+
+| Editor | Blind | Feedback | Difference (pp) |
+| --- | ---: | ---: | ---: |
+| GPT-OSS-120B | 32.55% | 32.06% | −0.49 |
+| N0.5 Flash | 31.76% | 32.30% | +0.54 |
+| DeepSeek V4 Flash | 33.07% | 32.38% | −0.69 |
+| MiniMax M2.5 | 33.82% | 31.81% | −2.01 |
+
+Across 36 pairs, feedback won 12, lost 13 and tied 11. The average change was −0.66 percentage points. The central 95% of an exploratory resampling of search repeats ranged from −1.42 to +0.09 points. These runs give little evidence of a consistent benefit from showing scores. They do not establish a general ranking of the editors.
+
+[Control protocol](feedback/PROTOCOL.md) · [Results](feedback/summary.json) · [Reproduction](feedback/README.md) · [Terms](NOTICE.md)
+
+## Earlier interactive search
+
 How much do eleven more experiments buy? GPT-OSS-120B and Naive-N0.5-Flash each proposed twelve edits to the same pretrained LunarLander PPO actor per environment. Both could inspect tensor rows and see rollout feedback. The actor flies alone.
 
 [Analysis plan](comparison/PROTOCOL.md) · [Frozen selections](comparison/choices.json) · [Paired episodes](comparison/episodes.json) · [Intervals](comparison/summary.json) · [Terms](NOTICE.md)

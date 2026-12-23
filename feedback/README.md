@@ -33,3 +33,7 @@ uv run python -m feedback.records pack output/new-control output/new-records
 ```
 
 NaiveAI provided API credits for N0.5 Flash as part of a paid collaboration.
+
+The production run used 180 valid model calls. Failed transport attempts were resumed from disk. The blinded and feedback branches shared the first four proposals and never exchanged subsequent proposals. We replayed all 720 generated proposals on the development seeds and verified their scores. Fifty distinct actors including the base produced 102 distinct actor/environment panels in testing.
+
+The reported interval is an exploratory sensitivity analysis added after the primary comparison. Within each of the twelve model/environment cells, resample the three search pairs with replacement 20,000 times (NumPy generator seed 912). Preserve pairing, the original task weights and all test starts. Report the 2.5 and 97.5 percentiles. Three repeats per cell give limited precision.
