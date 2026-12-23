@@ -49,8 +49,8 @@ def paired(before, after, mode, alpha):
     return interval(expand(before), expand(after), alpha)
 
 
-def stage(pool, items, start, n):
-    rows = {k: [] for k in NAMES}
+def stage(pool, items, start, n, names=NAMES):
+    rows = {k: [] for k in names}
     for (k, _), result in zip(items, pool.map(trial, [(k, o, start, n) for k, o in items])):
         result["candidate"] = {"id": len(rows[k])}
         rows[k].append(result)
@@ -81,48 +81,55 @@ def run(folder, phase):
             return
         second = list(proposals(folder, 2))
         save(folder, "development2", stage(pool, second, 50000, 64))
-        selections = stage(pool, items + second, 60000, 64)
-        selected = {}
-        for k, (base, *others) in selections.items():
-            best = choose(
-                others,
-                base["damaged"][METRIC],
-                base["nominal"][METRIC],
-                context_specific=CONDITIONS[k].mirrored,
-            )
-            if best:
-                selected[k] = best["ops"]
-        save(folder, "selection", {"pool": selections, "selected": selected})
-        approval = stage(
-            pool, [(k, ops) for k, v in selected.items() for ops in ([], v)], 61000, 256
+        assess(folder, pool, items + second, NAMES)
+
+
+def assess(folder, pool, items, names):
+    """Apply identical selection, approval and test rules to either interface."""
+    selections = stage(pool, items, 60000, 64, names)
+    selected = {}
+    for k in names:
+        base, *others = selections[k]
+        best = choose(
+            others,
+            base["damaged"][METRIC],
+            base["nominal"][METRIC],
+            context_specific=CONDITIONS[k].mirrored,
         )
-        gates = {}
-        for k in selected:
-            task, nominal = [paired(*approval[k], m, 0.05 / 72) for m in ("damaged", "nominal")]
-            gates[k] = dict(
-                task=task,
-                nominal=nominal,
-                **decision(task, nominal, 0.05, 0.05, CONDITIONS[k].mirrored),
-            )
-        save(folder, "approval", {"pool": approval, "gates": gates})
-        final = stage(
-            pool,
-            [
-                (k, ops)
-                for k in NAMES
-                for ops in ([], selected[k] if gates.get(k, {}).get("accepted") else [])
-            ],
-            62000,
-            256,
+        if best:
+            selected[k] = best["ops"]
+    save(folder, "selection", {"pool": selections, "selected": selected})
+    approval = stage(
+        pool, [(k, ops) for k, v in selected.items() for ops in ([], v)], 61000, 256, names
+    )
+    gates = {}
+    for k in selected:
+        task, nominal = [paired(*approval[k], m, 0.05 / 72) for m in ("damaged", "nominal")]
+        gates[k] = dict(
+            task=task,
+            nominal=nominal,
+            **decision(task, nominal, 0.05, 0.05, CONDITIONS[k].mirrored),
         )
-        for k, (a, b) in final.items():
-            print(
-                k,
-                [r["damaged"]["bits"].count("1") for r in (a, b)],
-                gates.get(k, {}).get("accepted"),
-                paired(a, b, "damaged", 0.05),
-            )
-        save(folder, "final", final)
+    save(folder, "approval", {"pool": approval, "gates": gates})
+    final = stage(
+        pool,
+        [
+            (k, ops)
+            for k in names
+            for ops in ([], selected[k] if gates.get(k, {}).get("accepted") else [])
+        ],
+        62000,
+        256,
+        names,
+    )
+    for k, (a, b) in final.items():
+        print(
+            k,
+            [r["damaged"]["bits"].count("1") for r in (a, b)],
+            gates.get(k, {}).get("accepted"),
+            paired(a, b, "damaged", 0.05),
+        )
+    save(folder, "final", final)
 
 
 if __name__ == "__main__":

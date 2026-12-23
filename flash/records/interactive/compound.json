@@ -1,0 +1,351 @@
+[
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[0,1,2,3,4,5,6,7]}}",
+    "usage": {
+      "completion_tokens": 432,
+      "prompt_tokens": 7360,
+      "total_tokens": 7792,
+      "completion_tokens_details": {
+        "reasoning_tokens": 399,
+        "text_tokens": 33
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 8776,
+      "total_tokens": 16968,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 7360
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"angle_gain\",\"hypothesis\":\"Compound wind/gravity excites pitch rotation near touchdown; scaling the first-layer inputs for body angle and angular velocity increases side-thruster gain so attitude is corrected earlier. Other sensors are left unchanged to preserve nominal performance.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[1.0,1.0,1.0,1.0,2.5,2.0,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 4828,
+      "prompt_tokens": 8816,
+      "total_tokens": 13644,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4688,
+        "text_tokens": 140
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 8768
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w3\",\"rows\":[0,1,2,3]}}",
+    "usage": {
+      "completion_tokens": 2838,
+      "prompt_tokens": 11704,
+      "total_tokens": 14542,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2813,
+        "text_tokens": 25
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 8768
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"b3\",\"rows\":[0,1,2,3]}}",
+    "usage": {
+      "completion_tokens": 6924,
+      "prompt_tokens": 17168,
+      "total_tokens": 24092,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6899,
+        "text_tokens": 25
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 11648
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"lat_pos_gain\",\"hypothesis\":\"The compound wind pushes the lander sideways; the current network reacts too weakly to x error and horizontal velocity, so it drifts off the pad even when it",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 17328,
+      "total_tokens": 25520,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8141,
+        "text_tokens": 51
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 17152
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"wind_drift_gain\",\"hypothesis\":\"Compound wind drifts the lander laterally (x reaches 0.55 on successful episodes), so boost the first-layer sensitivity to x error and horizontal velocity so the network counteracts the wind sooner.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.0,1.0,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 691,
+      "prompt_tokens": 17424,
+      "total_tokens": 18115,
+      "completion_tokens_details": {
+        "reasoning_tokens": 551,
+        "text_tokens": 140
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 17280
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 21101,
+      "total_tokens": 29293,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 17408
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w2\",\"rows\":[0,1,2,3,4,5,6,7]}}",
+    "usage": {
+      "completion_tokens": 748,
+      "prompt_tokens": 21141,
+      "total_tokens": 21889,
+      "completion_tokens_details": {
+        "reasoning_tokens": 715,
+        "text_tokens": 33
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 21056
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"mod_angular_gain\",\"hypothesis\":\"The 2.5x angular gain in candidate 0 improved compound safety but destabilized nominal (crash 0.1875) via overcorrection. Compound crashes are tilt-induced at touchdown, so try a moderate angular/angular-velocity gain of 1.6x/1.3x to correct attitude before contact without thrashing on the quiet nominal episodes.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[1.0,1.0,1.0,1.0,1.6,1.3,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 6940,
+      "prompt_tokens": 31895,
+      "total_tokens": 38835,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6765,
+        "text_tokens": 175
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 21120
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"brake_lateral_mid\",\"hypothesis\":\"Candidate 1 showed that stronger lateral/x gain improves nominal completion and compound safe-landing rate, but it can over-correct and flip the body. Candidate 2 showed moderate angular gain helps attitude but hurts nominal completion when used alone. Combine a slightly reduced version of candidate 1's lateral gain with vertical-velocity gain for earlier braking under the weaker main engine and stronger gravity, plus modest angular damping to avoid side-thruster flips while keeping nominal completion above the 95% floor.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[2.6,1.0,2.2,1.5,1.5,1.3,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 8014,
+      "prompt_tokens": 34899,
+      "total_tokens": 42913,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7816,
+        "text_tokens": 198
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 31872
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand_lat_main_bias\",\"hypothesis\":\"Candidate 1's lateral gain gives the needed completion gain but lets side engines flip the body. Keep its x/velocity gain, but reduce side-engine logit authority and bias the main engine so the weaker main power and stronger gravity are braked without thrashing; also reduce the off action so the lander does not hover instead of settling.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.0,1.0,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{\"op\":\"output_affine\",\"scale\":[0.85,0.65,1.2,0.65],\"offset\":[-0.05,-0.05,0.15,-0.05],\"permutation\":[0,1,2,3]}]}}",
+    "usage": {
+      "completion_tokens": 6433,
+      "prompt_tokens": 38553,
+      "total_tokens": 44986,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6204,
+        "text_tokens": 229
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 34880
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"lat_gain_ang_damp\",\"hypothesis\":\"Candidate 1's lateral/x gain is the only change that raised compound solution and safe-landing rates while keeping nominal completion above 95%, but it can oscillate and flip near touchdown. Keep that gain and add stronger angular-velocity damping so side engines arrest rotation without changing the nominal control mapping as much as the broader candidate 3 change did.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.0,1.8,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 2024,
+      "prompt_tokens": 41814,
+      "total_tokens": 43838,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1854,
+        "text_tokens": 170
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 38528
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"x_ang_mid\",\"hypothesis\":\"Try an intermediate between the best nominal-preserving lateral policy and the best compound-safe attitude policy: strong x/velocity gain preserves nominal performance, while moderate angle and angular-velocity gains provide compound attitude correction without the excessive mid-air side-thrust that made pure angular scaling hurt nominal completion.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[2.5,1.0,2.2,1.0,1.5,1.4,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 3829,
+      "prompt_tokens": 45228,
+      "total_tokens": 49057,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3675,
+        "text_tokens": 154
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 41792
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[8,9,10,11,12,13,14,15]}}",
+    "usage": {
+      "completion_tokens": 1452,
+      "prompt_tokens": 48180,
+      "total_tokens": 49632,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1413,
+        "text_tokens": 39
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 45184
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand5_angle\",\"hypothesis\":\"Candidate 5 is the best nominal-preserving policy and already improves compound safe landing, but some traces still end with one leg off the pad. Add a mild body-angle gain to candidate 5 so the controller levels the body slightly earlier, helping both legs contact together without the large angle gain that hurt nominal completion in candidates 2 and 3.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.2,1.8,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 3634,
+      "prompt_tokens": 49601,
+      "total_tokens": 53235,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3466,
+        "text_tokens": 168
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 48128
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[16,17,18,19,20,21,22,23]}}",
+    "usage": {
+      "completion_tokens": 4471,
+      "prompt_tokens": 52995,
+      "total_tokens": 57466,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4430,
+        "text_tokens": 41
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 49600
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 54421,
+      "total_tokens": 62613,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 52992
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand5_angvel_more\",\"hypothesis\":\"Candidate 5 showed that x/velocity gain plus 1.8x angular-velocity damping is the best nominal-preserving compromise (98.4% compound safe, 98.4% nominal solution). Several compound traces still tip on touchdown, so raise angular-velocity damping further to 2.5x to arrest body rotation at contact, keeping the candidate-5 lateral gains that preserve nominal performance.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.0,2.5,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 3491,
+      "prompt_tokens": 54461,
+      "total_tokens": 57952,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3307,
+        "text_tokens": 184
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 54400
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand6_mainbias\",\"hypothesis\":\"All candidates so far only changed input sensitivities, yet the compound physics has 20% less main power and 15% more gravity, so weaker braking is the core deficit and no bias change has been tried yet. Candidate 6 already gives 100% nominal completion with 100% nominal safety, so add only a mild main-engine logit bias to compensate for weaker braking while keeping the input mapping that preserves nominal performance intact.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[2.5,1.0,2.2,1.0,1.5,1.4,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]},{\"op\":\"output_affine\",\"scale\":[1.0,1.0,1.0,1.0],\"offset\":[0.0,0.0,0.35,0.0],\"permutation\":[0,1,2,3]}]}}",
+    "usage": {
+      "completion_tokens": 523,
+      "prompt_tokens": 57909,
+      "total_tokens": 58432,
+      "completion_tokens_details": {
+        "reasoning_tokens": 276,
+        "text_tokens": 247
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 54400
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand8_vx_more\",\"hypothesis\":\"Candidate 8 is the best so far (compound goal 0.0625, solution 0.15625, nominal solution 0.984). Its failing trace still touches down with lateral velocity ~0.6, swinging x across the pad. Increase horizontal-velocity damping further on top of candidate 8 to arrest lateral oscillation before both legs reach the pad, while keeping the angular damping that protects nominal completion.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,3.2,1.0,1.0,2.5,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 2843,
+      "prompt_tokens": 61480,
+      "total_tokens": 64323,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2651,
+        "text_tokens": 192
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 57856
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"cand8_angvel_32\",\"hypothesis\":\"Candidate 8's compound failures occur when the lander reaches the pad while swinging with high angular velocity (observed ~0.58 rad/s at one-leg contact, tilting to a crash), and its nominal completion stayed at 98.4%. Since raising angular-velocity damping from 1.8x (candidate 5) to 2.5x (candidate 8) improved compound solution rate from 0.109 to 0.156, extend that trend with 3.2x angular-velocity damping while keeping the candidate-8 lateral gains that preserve nominal performance.\",\"ops\":[{\"op\":\"input_affine\",\"scale\":[3.0,1.0,2.5,1.0,1.0,3.2,1.0,1.0],\"offset\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}]}}",
+    "usage": {
+      "completion_tokens": 4407,
+      "prompt_tokens": 64369,
+      "total_tokens": 68776,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4179,
+        "text_tokens": 228
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 61440
+      }
+    }
+  }
+]

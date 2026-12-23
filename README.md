@@ -6,7 +6,7 @@ deployment. Inspired by [Weight-Space Programming](https://rikiyat.github.io/blo
 
 [Article](https://www.latentpaths.com/writings/policy-surgery) · [Terms](NOTICE.md)
 
-[Follow-up with N0.5 Flash](flash/README.md) covers a separate batched search, paired crosswind tests and operation ablations. The original results below are unchanged.
+[Follow-up with N0.5 Flash](flash/README.md) covers the original interactive search with Flash, a separate batched run and crosswind ablations. The original results below are unchanged.
 
 ## Reproduce
 

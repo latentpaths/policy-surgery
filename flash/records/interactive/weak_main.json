@@ -1,0 +1,367 @@
+[
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[0,1,2,3,4,5,6,7]}}",
+    "usage": {
+      "completion_tokens": 438,
+      "prompt_tokens": 7645,
+      "total_tokens": 8083,
+      "completion_tokens_details": {
+        "reasoning_tokens": 405,
+        "text_tokens": 33
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"b3\",\"rows\":[0,1,2,3]}}",
+    "usage": {
+      "completion_tokens": 1266,
+      "prompt_tokens": 9061,
+      "total_tokens": 10327,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1241,
+        "text_tokens": 25
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 7616
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w3\",\"rows\":[0,1,2,3]}}",
+    "usage": {
+      "completion_tokens": 4082,
+      "prompt_tokens": 9221,
+      "total_tokens": 13303,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4057,
+        "text_tokens": 25
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 9024
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 14685,
+      "total_tokens": 22877,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 9216
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"main_bias_plus\",\"hypothesis\":\"Under weak_main the main thrust is only 0.75, so the original policy lands slightly too fast; a small positive bias to the main-engine logit should make it engage main earlier and stay on longer without changing other control logic.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"b3\",\"index\":[2],\"value\":0.08}]}]}}",
+    "usage": {
+      "completion_tokens": 1683,
+      "prompt_tokens": 14725,
+      "total_tokens": 16408,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1587,
+        "text_tokens": 96
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 14656
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"main_bias_stronger\",\"hypothesis\":\"Candidate 1 gained 4.7pp under weak_main but cost 3.1pp nominal. Pushing slightly harder and slightly discouraging 'off' should buy more braking margin; the nominal loss should stay within tolerance.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"b3\",\"index\":[2],\"value\":0.12},{\"tensor\":\"b3\",\"index\":[0],\"value\":-0.03}]}]}}",
+    "usage": {
+      "completion_tokens": 780,
+      "prompt_tokens": 18306,
+      "total_tokens": 19086,
+      "completion_tokens_details": {
+        "reasoning_tokens": 669,
+        "text_tokens": 111
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 14720
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"b1\",\"rows\":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63]}}",
+    "usage": {
+      "completion_tokens": 1496,
+      "prompt_tokens": 22338,
+      "total_tokens": 23834,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1297,
+        "text_tokens": 199
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 18304
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"b1\",\"rows\":[0,1,2,3,4,5,6,7]}}",
+    "usage": {
+      "completion_tokens": 149,
+      "prompt_tokens": 22567,
+      "total_tokens": 22716,
+      "completion_tokens_details": {
+        "reasoning_tokens": 116,
+        "text_tokens": 33
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 22336
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]}}",
+    "usage": {
+      "completion_tokens": 320,
+      "prompt_tokens": 22823,
+      "total_tokens": 23143,
+      "completion_tokens_details": {
+        "reasoning_tokens": 257,
+        "text_tokens": 63
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 22528
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"inspect\",\"args\":{\"tensor\":\"w1\",\"rows\":[8,9,10,11,12,13,14,15]}}",
+    "usage": {
+      "completion_tokens": 100,
+      "prompt_tokens": 22916,
+      "total_tokens": 23016,
+      "completion_tokens_details": {
+        "reasoning_tokens": 61,
+        "text_tokens": 39
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 22784
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"contact_side_gate\",\"hypothesis\":\"A dedicated hidden unit driven only by leg contacts can veto side thrusters after touchdown: setting its weights zero airborne, negative on contact, and its output weights to penalize actions 1 and 3 should stop the grounded side-engine sliding and tipping seen in the weak-main crashes.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5}]}]}}",
+    "usage": {
+      "completion_tokens": 2941,
+      "prompt_tokens": 24337,
+      "total_tokens": 27278,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2622,
+        "text_tokens": 319
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 22912
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"contact_gate_main_bias\",\"hypothesis\":\"The contact-gated side-veto gave the biggest weak_main gain with minimal nominal loss. Adding the small main bias should further compensate weak_main thrust while preserving the grounded side-engine suppression; this tests whether the two fixes stack.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5},{\"tensor\":\"b3\",\"index\":[2],\"value\":0.08}]}]}}",
+    "usage": {
+      "completion_tokens": 936,
+      "prompt_tokens": 28432,
+      "total_tokens": 29368,
+      "completion_tokens_details": {
+        "reasoning_tokens": 611,
+        "text_tokens": 325
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 24320
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"contact_gate_strong\",\"hypothesis\":\"With the contact veto in place the remaining weak_main failure is a single-leg touchdown that still fires a side engine and flips. Doubling the gate drive and output veto should make any contact decisively disable both side thrusters, converting those episodes to main/off landings while keeping nominal behavior intact.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-6.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-6.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":3.0},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":3.0}]}]}}",
+    "usage": {
+      "completion_tokens": 1840,
+      "prompt_tokens": 32999,
+      "total_tokens": 34839,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1517,
+        "text_tokens": 323
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 28416
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 37393,
+      "total_tokens": 45585,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 32960
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"two_leg_side_gate\",\"hypothesis\":\"The strong single-leg veto may over-suppress useful side corrections during one-leg touchdown. A two-leg contact gate keeps the original side behavior during single-leg contact and only strongly disables sides once both legs are grounded, which should preserve landing control while reducing post-landing sliding.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":3.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":3.0},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":3.0}]}]}}",
+    "usage": {
+      "completion_tokens": 2920,
+      "prompt_tokens": 37433,
+      "total_tokens": 40353,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2602,
+        "text_tokens": 318
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 37376
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"main_gain_x1_3\",\"hypothesis\":\"With a 25% power loss the braking loop is effectively under-gained. Scaling all main-engine output weights by 1.3 raises main selection only where the network was already leaning toward main, which should restore closed-loop braking authority without a blanket bias.\",\"ops\":[{\"op\":\"output_affine\",\"scale\":[1.0,1.0,1.3,1.0],\"offset\":[0,0,0,0],\"permutation\":[0,1,2,3]}]}}",
+    "usage": {
+      "completion_tokens": 2823,
+      "prompt_tokens": 41367,
+      "total_tokens": 44190,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2699,
+        "text_tokens": 124
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 37376
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"gate_plus_main_gain\",\"hypothesis\":\"Combining the successful contact-gated side veto with the closed-loop main gain should stack their benefits: the gate prevents post-touchdown side thrusters from flipping the lander, while the 1.3 main-logit gain restores braking authority under weak_main.\",\"ops\":[{\"op\":\"output_affine\",\"scale\":[1.0,1.0,1.3,1.0],\"offset\":[0.0,0.0,0.0,0.0],\"permutation\":[0,1,2,3]},{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5}]}]}}",
+    "usage": {
+      "completion_tokens": 2045,
+      "prompt_tokens": 45282,
+      "total_tokens": 47327,
+      "completion_tokens_details": {
+        "reasoning_tokens": 1675,
+        "text_tokens": 370
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 41344
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"gate_plus_dive_brake\",\"hypothesis\":\"The contact gate fixed grounded side thrusters but not hard low-altitude impacts. Adding a dive-brake unit driven by vertical velocity that boosts main and penalizes 'off' while descending, but lets off once both legs are grounded, should cushion weak-main touchdowns without fighting the gate.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5},{\"tensor\":\"w1\",\"index\":[62,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,3],\"value\":-2.5},{\"tensor\":\"w1\",\"index\":[62,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,6],\"value\":-2.0},{\"tensor\":\"w1\",\"index\":[62,7],\"value\":-2.0},{\"tensor\":\"b1\",\"index\":[62],\"value\":2.0},{\"tensor\":\"w3\",\"index\":[0,62],\"value\":-1.0},{\"tensor\":\"w3\",\"index\":[1,62],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[2,62],\"value\":2.0},{\"tensor\":\"w3\",\"index\":[3,62],\"value\":0.0}]}]}}",
+    "usage": {
+      "completion_tokens": 5714,
+      "prompt_tokens": 49792,
+      "total_tokens": 55506,
+      "completion_tokens_details": {
+        "reasoning_tokens": 5159,
+        "text_tokens": 555
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 45248
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"opposite_side_contact_veto\",\"hypothesis\":\"The remaining crash comes from firing the opposite side engine after the opposite leg is grounded. Penalizing the left-side engine only when the right leg is in contact, and the right-side engine only when the left leg is in contact, should stop post-touchdown flipping while preserving useful same-side side control.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[62,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,6],\"value\":4.0},{\"tensor\":\"w1\",\"index\":[62,7],\"value\":0.0},{\"tensor\":\"b1\",\"index\":[62],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":4.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":-1.5},{\"tensor\":\"w3\",\"index\":[3,62],\"value\":-1.5}]}]}}",
+    "usage": {
+      "completion_tokens": 5322,
+      "prompt_tokens": 56807,
+      "total_tokens": 62129,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4872,
+        "text_tokens": 450
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 49792
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 60773,
+      "total_tokens": 68965,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 56768
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"gate_plus_terminal_brake\",\"hypothesis\":\"Restoring candidate 2's proven contact-gated side veto and adding a mild terminal dive-brake should reduce its remaining weak_main crashes, which trace to late hard touchdowns with no contact. The brake activates only at |vertical velocity| above ~0.8 while both legs are airborne, so it cushions late impacts without changing the proven main/off behavior during normal descent.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5},{\"tensor\":\"b3\",\"index\":[2],\"value\":0.08},{\"tensor\":\"w1\",\"index\":[62,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,3],\"value\":-0.6},{\"tensor\":\"w1\",\"index\":[62,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[62,6],\"value\":-4.0},{\"tensor\":\"w1\",\"index\":[62,7],\"value\":-4.0},{\"tensor\":\"b1\",\"index\":[62],\"value\":4.0},{\"tensor\":\"w3\",\"index\":[0,62],\"value\":-0.5},{\"tensor\":\"w3\",\"index\":[1,62],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[2,62],\"value\":0.6},{\"tensor\":\"w3\",\"index\":[3,62],\"value\":0.0}]}]}}",
+    "usage": {
+      "completion_tokens": 813,
+      "prompt_tokens": 60813,
+      "total_tokens": 61626,
+      "completion_tokens_details": {
+        "reasoning_tokens": 226,
+        "text_tokens": 587
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 60736
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "",
+    "usage": {
+      "completion_tokens": 8192,
+      "prompt_tokens": 68315,
+      "total_tokens": 76507,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8192,
+        "text_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 60800
+      }
+    }
+  },
+  {
+    "model": "naive-n0.5-flash",
+    "content": "\n\n{\"tool\":\"evaluate\",\"args\":{\"name\":\"gate_plus_bias\",\"hypothesis\":\"Adding a small main-engine bias to the proven contact-gated side veto should compensate the 25% power loss under weak_main, while the gate keeps side engines off after touchdown to avoid the flipping crashes seen in the original policy.\",\"ops\":[{\"op\":\"set\",\"edits\":[{\"tensor\":\"w1\",\"index\":[63,0],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,1],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,2],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,3],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,4],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,5],\"value\":0.0},{\"tensor\":\"w1\",\"index\":[63,6],\"value\":-3.0},{\"tensor\":\"w1\",\"index\":[63,7],\"value\":-3.0},{\"tensor\":\"b1\",\"index\":[63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[0,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[1,63],\"value\":1.5},{\"tensor\":\"w3\",\"index\":[2,63],\"value\":0.0},{\"tensor\":\"w3\",\"index\":[3,63],\"value\":1.5},{\"tensor\":\"b3\",\"index\":[2],\"value\":0.06}]}]}}",
+    "usage": {
+      "completion_tokens": 422,
+      "prompt_tokens": 68355,
+      "total_tokens": 68777,
+      "completion_tokens_details": {
+        "reasoning_tokens": 96,
+        "text_tokens": 326
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 68288
+      }
+    }
+  }
+]
