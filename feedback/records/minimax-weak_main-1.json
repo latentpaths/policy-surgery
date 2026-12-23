@@ -1,0 +1,851 @@
+{
+  "first": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 355,
+      "completion_tokens": 5632
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine logit to compensate for reduced thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "idea": "Increase vertical velocity sensitivity to perceive faster descent, prompting more thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Combine moderate main engine boost with increased descent perception.",
+        "s": [
+          1,
+          0.9,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce side engine scaling to focus on main engine, and adjust angle sensitivity for stability.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.8,
+          1.3,
+          0.8
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 4357
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine logit strongly and increase vertical velocity sensitivity to compensate for reduced thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1.4,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          2.0,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase height scaling to make the agent think it is lower, prompting earlier main engine firing, with moderate boost.",
+        "s": [
+          1,
+          1.3,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.2,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce side engine scaling and angle sensitivity to focus on vertical thrust and improve stability, with strong main engine boost.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.7,
+          0.7,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.6,
+          1.8,
+          0.6
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "idea": "Increase leg contact sensitivity and vertical velocity scaling to encourage more thrust when legs are not yet in contact, with moderate main engine boost.",
+        "s": [
+          1,
+          1,
+          1,
+          1.3,
+          1,
+          1,
+          1.2,
+          1.2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1039,
+      "completion_tokens": 5350
+    },
+    "edits": [
+      {
+        "idea": "Combine height and vertical velocity scaling with strong main engine boost to compensate for reduced thrust.",
+        "s": [
+          1,
+          1.4,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          2.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.5,
+          0
+        ]
+      },
+      {
+        "idea": "Increase leg contact sensitivity while reducing side engine scaling to focus on vertical thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1.3,
+          1.3
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.6,
+          1.5,
+          0.6
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase angle and angular velocity scaling to improve stability, with moderate main engine boost.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.2,
+          0
+        ]
+      },
+      {
+        "idea": "Increase horizontal and vertical velocity scaling to enhance descent perception, with strong main engine boost.",
+        "s": [
+          1,
+          1,
+          1.5,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.8,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 714,
+      "completion_tokens": 10372
+    },
+    "edits": [
+      {
+        "idea": "Aggressively boost main engine and suppress side engines, reduce angle sensitivity, increase vertical velocity and height sensitivity to compensate for weaker thrust.",
+        "s": [
+          1,
+          1.1,
+          1,
+          1.2,
+          0.6,
+          0.6,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.5,
+          1.5,
+          0.5
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Moderate main engine boost with modest side engine reduction and lighter angle scaling to preserve normal performance.",
+        "s": [
+          1,
+          1.05,
+          1,
+          1,
+          0.75,
+          0.75,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.7,
+          1.35,
+          0.7
+        ],
+        "d": [
+          0,
+          0,
+          0.6,
+          0
+        ]
+      },
+      {
+        "idea": "Increase vertical velocity sensitivity to detect descent earlier, combined with moderate main engine boost and side engine suppression.",
+        "s": [
+          1,
+          1.05,
+          1,
+          1.15,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.65,
+          1.4,
+          0.65
+        ],
+        "d": [
+          0,
+          0,
+          0.7,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce horizontal position sensitivity to focus on vertical control, moderate main engine boost, maintain angle stability.",
+        "s": [
+          0.9,
+          1.1,
+          1,
+          1.1,
+          0.75,
+          0.75,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.65,
+          1.4,
+          0.65
+        ],
+        "d": [
+          0,
+          0,
+          0.8,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1123,
+      "completion_tokens": 5202
+    },
+    "edits": [
+      {
+        "idea": "Increase main engine scaling and bias, add negative vy bias to detect descent faster, reduce angle sensitivity.",
+        "s": [
+          0.9,
+          1.15,
+          1,
+          1.2,
+          0.7,
+          0.7,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.6,
+          1.6,
+          0.6
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Moderate main engine boost with stronger side engine suppression, keep vertical velocity scaling moderate.",
+        "s": [
+          0.85,
+          1.1,
+          1,
+          1.15,
+          0.75,
+          0.75,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.55,
+          1.5,
+          0.55
+        ],
+        "d": [
+          0,
+          0,
+          0.9,
+          0
+        ]
+      },
+      {
+        "idea": "Strong vertical velocity scaling and height scaling, moderate main engine boost, small negative vy bias.",
+        "s": [
+          0.95,
+          1.2,
+          1,
+          1.25,
+          0.65,
+          0.65,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.65,
+          1.55,
+          0.65
+        ],
+        "d": [
+          0,
+          0,
+          1.1,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive main engine scaling and bias, strong vy scaling, minimal angle sensitivity, suppress side engines.",
+        "s": [
+          0.9,
+          1.15,
+          1,
+          1.3,
+          0.6,
+          0.6,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          -0.25,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.5,
+          1.7,
+          0.5
+        ],
+        "d": [
+          0,
+          0,
+          1.2,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      51,
+      53
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      54,
+      57
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      50,
+      63
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      49,
+      58
+    ],
+    [
+      43,
+      44
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      51,
+      53
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      54,
+      57
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      39,
+      62
+    ],
+    [
+      54,
+      61
+    ],
+    [
+      54,
+      60
+    ],
+    [
+      55,
+      59
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      52,
+      59
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ]
+}

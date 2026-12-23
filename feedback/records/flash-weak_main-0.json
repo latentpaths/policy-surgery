@@ -1,0 +1,891 @@
+{
+  "first": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 9590,
+      "prompt_tokens": 363,
+      "total_tokens": 9953,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9256,
+        "text_tokens": 334
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify main-engine logit so it wins borderline decisions, increasing main thrust use under 75% power.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Combine main-logit gain with vertical velocity scaling to trigger main engine earlier.",
+        "s": [
+          1,
+          1,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.3,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Scale perceived height down and vertical velocity up to make policy act as if lower and falling faster, increasing main use.",
+        "s": [
+          1,
+          0.8,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Mild main-engine bias plus gain to expand main action region for reduced thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 17859,
+      "prompt_tokens": 695,
+      "total_tokens": 18554,
+      "completion_tokens_details": {
+        "reasoning_tokens": 17512,
+        "text_tokens": 347
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Strong main-engine bias and gain with lowered height perception to compensate for 75% power.",
+        "s": [
+          1,
+          0.85,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.8,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.9,
+          0
+        ]
+      },
+      {
+        "idea": "Height-scaled main trigger: perceive lower to fire main earlier under reduced thrust.",
+        "s": [
+          1,
+          0.7,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.7,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.4,
+          0
+        ]
+      },
+      {
+        "idea": "Vertical-velocity-amplified main trigger with moderate gain.",
+        "s": [
+          1,
+          0.9,
+          1,
+          1.6,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Stability-focused: reduce side-engine gains and angular sensitivity while boosting main.",
+        "s": [
+          1,
+          0.8,
+          1,
+          1.4,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.85,
+          1.7,
+          0.85
+        ],
+        "d": [
+          0,
+          0,
+          0.6,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 11877,
+      "prompt_tokens": 1036,
+      "total_tokens": 12913,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11504,
+        "text_tokens": 373
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify falling-speed perception and main logit to trigger earlier, longer main burns under 75% thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1.35,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.3,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "idea": "Perceive lower altitude and faster fall while damping attitude inputs to keep the stronger main burn stable.",
+        "s": [
+          1,
+          0.85,
+          1,
+          1.25,
+          0.85,
+          0.85,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.4,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Shift the main-action region and reduce side-engine sensitivity to avoid lateral perturbations during longer main burns.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.75,
+          1.1,
+          0.75
+        ],
+        "d": [
+          0,
+          0,
+          0.4,
+          0
+        ]
+      },
+      {
+        "idea": "Use input biases to make the policy act as if lower and falling faster, increasing main use without amplifying logit variance.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.35,
+          0,
+          -0.25,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.35,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 15170,
+      "prompt_tokens": 745,
+      "total_tokens": 15915,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14823,
+        "text_tokens": 347
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      }
+    },
+    "edits": [
+      {
+        "idea": "Proven main-bias baseline from prior round, safe fallback.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.500001,
+          0
+        ]
+      },
+      {
+        "idea": "Slightly stronger main logit gain to push borderline main-thrust decisions under reduced engine power.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.25,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Subtle perceived-lower/faster-fall scaling to trigger main earlier, paired with proven main bias.",
+        "s": [
+          1,
+          0.95,
+          1,
+          1.05,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Stronger earlier-main trigger via height/vy scaling while keeping main gain moderate to limit normal losses.",
+        "s": [
+          1,
+          0.9,
+          1,
+          1.1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 8029,
+      "prompt_tokens": 1118,
+      "total_tokens": 9147,
+      "completion_tokens_details": {
+        "reasoning_tokens": 7697,
+        "text_tokens": 332
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "More uniform main thrust via stronger bias with slightly reduced gain to protect normal landings.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.0,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.9,
+          0
+        ]
+      },
+      {
+        "idea": "Moderate stronger main bias with modest gain to push main use under 75% power.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.8,
+          0
+        ]
+      },
+      {
+        "idea": "Proven gain with a slightly stronger main bias to increase changed success without much gain amplification.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.7,
+          0
+        ]
+      },
+      {
+        "idea": "Small bias increase from best baseline to exploit remaining main-thrust deficit while keeping normal risk low.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.6,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      52,
+      53
+    ],
+    [
+      55,
+      53
+    ],
+    [
+      49,
+      47
+    ],
+    [
+      55,
+      59
+    ],
+    [
+      45,
+      50
+    ],
+    [
+      47,
+      47
+    ],
+    [
+      46,
+      48
+    ],
+    [
+      56,
+      55
+    ],
+    [
+      49,
+      55
+    ],
+    [
+      54,
+      58
+    ],
+    [
+      53,
+      56
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      52,
+      53
+    ],
+    [
+      55,
+      53
+    ],
+    [
+      49,
+      47
+    ],
+    [
+      55,
+      59
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      55,
+      59
+    ],
+    [
+      54,
+      55
+    ],
+    [
+      49,
+      52
+    ],
+    [
+      49,
+      53
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      53,
+      50
+    ],
+    [
+      48,
+      56
+    ],
+    [
+      52,
+      49
+    ],
+    [
+      55,
+      54
+    ]
+  ]
+}

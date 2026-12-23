@@ -1,0 +1,669 @@
+{
+  "first": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 372,
+      "completion_tokens": 5161
+    },
+    "edits": [
+      {
+        "idea": "Increase horizontal sensitivity and boost side thrusters to counter wind.",
+        "s": [
+          1.3,
+          1.0,
+          1.3,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "g": [
+          1.0,
+          1.2,
+          1.0,
+          1.2
+        ],
+        "d": [
+          0,
+          2.0,
+          0,
+          2.0
+        ]
+      },
+      {
+        "idea": "Increase angle sensitivity and main engine output to compensate for weaker thrust.",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.3,
+          1.3,
+          1.0,
+          1.0
+        ],
+        "g": [
+          1.0,
+          1.0,
+          1.3,
+          1.0
+        ],
+        "d": [
+          0,
+          0,
+          3.0,
+          0
+        ]
+      },
+      {
+        "idea": "Lower height weight, boost leg contact signals for stable landing.",
+        "s": [
+          1.0,
+          0.8,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.2,
+          1.2
+        ]
+      },
+      {
+        "idea": "Boost all action logits and bias side thrusters for higher responsiveness.",
+        "g": [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "d": [
+          0,
+          2.0,
+          0,
+          2.0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 634,
+      "completion_tokens": 6032
+    },
+    "edits": [
+      {
+        "idea": "Boost vertical velocity and angle sensitivity, increase main engine scaling and bias to compensate for weaker thrust and higher gravity.",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.3,
+          1.2,
+          1.2,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.0,
+          1.0,
+          1.2,
+          1.0
+        ],
+        "d": [
+          0,
+          0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce height weight, amplify leg contacts, and add side thrust bias to better handle wind and improve landing detection.",
+        "s": [
+          1.0,
+          0.7,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.4,
+          1.4
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.0,
+          1.2,
+          1.0,
+          1.2
+        ],
+        "d": [
+          0,
+          1.5,
+          0,
+          1.5
+        ]
+      },
+      {
+        "idea": "Increase horizontal position and velocity scaling, strongly boost side engine scaling and bias to counteract wind.",
+        "s": [
+          1.4,
+          1.0,
+          1.4,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.0,
+          1.3,
+          1.0,
+          1.3
+        ],
+        "d": [
+          0,
+          2.5,
+          0,
+          2.5
+        ]
+      },
+      {
+        "idea": "Moderately increase all input and output scalings for overall sensitivity, with extra main engine bias to offset reduced thrust.",
+        "s": [
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1063,
+      "completion_tokens": 7350
+    },
+    "edits": [
+      {
+        "idea": "Boost vertical velocity and angle scaling, increase main engine scaling and bias, and side engine scaling to counteract wind and weaker thrust.",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.5,
+          1.4,
+          1.4,
+          1.0,
+          1.0
+        ],
+        "g": [
+          1.0,
+          1.3,
+          1.4,
+          1.3
+        ],
+        "d": [
+          0,
+          2.5,
+          3.5,
+          2.5
+        ]
+      },
+      {
+        "idea": "Reduce height weight, increase horizontal position and velocity scaling, boost leg contacts, increase side engine scaling and bias, moderate main engine scaling.",
+        "s": [
+          1.6,
+          0.6,
+          1.6,
+          1.0,
+          1.0,
+          1.0,
+          1.6,
+          1.6
+        ],
+        "g": [
+          1.0,
+          1.5,
+          1.2,
+          1.5
+        ],
+        "d": [
+          0,
+          3.0,
+          2.0,
+          3.0
+        ]
+      },
+      {
+        "idea": "Moderately increase all input scalings, heavily boost main engine scaling and bias, increase side engine scaling and bias for stronger response.",
+        "s": [
+          1.3,
+          1.3,
+          1.3,
+          1.3,
+          1.3,
+          1.3,
+          1.3,
+          1.3
+        ],
+        "g": [
+          1.0,
+          1.4,
+          1.5,
+          1.4
+        ],
+        "d": [
+          0,
+          3.0,
+          4.0,
+          3.0
+        ]
+      },
+      {
+        "idea": "Increase angle and angular velocity scaling heavily, boost side engine scaling and bias, increase main engine scaling moderately, enhance leg contacts.",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.7,
+          1.7,
+          1.4,
+          1.4
+        ],
+        "g": [
+          1.0,
+          1.6,
+          1.3,
+          1.6
+        ],
+        "d": [
+          0,
+          3.5,
+          3.0,
+          3.5
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 5522
+    },
+    "edits": [
+      {
+        "idea": "Reduce height scaling, boost leg contacts, increase main engine gain and bias, add slight horizontal sensitivity.",
+        "s": [
+          1.2,
+          0.7,
+          1.2,
+          1.0,
+          1.0,
+          1.0,
+          1.3,
+          1.3
+        ],
+        "g": [
+          1.0,
+          1.1,
+          1.2,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          3.0,
+          0
+        ]
+      },
+      {
+        "idea": "Strong horizontal sensitivity, reduced height weight, higher leg contact scaling, boost side engines for wind.",
+        "s": [
+          1.5,
+          0.6,
+          1.5,
+          1.0,
+          1.0,
+          1.0,
+          1.4,
+          1.4
+        ],
+        "g": [
+          1.0,
+          1.2,
+          1.0,
+          1.2
+        ],
+        "d": [
+          0,
+          2.0,
+          0,
+          2.0
+        ]
+      },
+      {
+        "idea": "Increase angle sensitivity, lower height weight, boost leg contacts, increase main engine thrust.",
+        "s": [
+          1.0,
+          0.7,
+          1.0,
+          1.0,
+          1.3,
+          1.3,
+          1.2,
+          1.2
+        ],
+        "g": [
+          1.0,
+          1.0,
+          1.3,
+          1.0
+        ],
+        "d": [
+          0,
+          0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "idea": "Moderate reduction in height weight, modest leg contact boost, slight increase in all engine gains, small main engine bias.",
+        "s": [
+          1.0,
+          0.8,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.1,
+          1.1
+        ],
+        "g": [
+          1.0,
+          1.05,
+          1.1,
+          1.05
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1048,
+      "completion_tokens": 7307
+    },
+    "edits": [
+      {
+        "idea": "Moderate main engine boost, slight side gain, leg contact boost, reduce height scaling.",
+        "s": [
+          1.0,
+          0.8,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.1,
+          1.1
+        ],
+        "g": [
+          1.0,
+          1.05,
+          1.15,
+          1.05
+        ],
+        "d": [
+          0,
+          0.5,
+          1.5,
+          0.5
+        ]
+      },
+      {
+        "idea": "Slight horizontal scaling, moderate side gain, leg boost, small main bias.",
+        "s": [
+          1.1,
+          0.8,
+          1.1,
+          1.0,
+          1.0,
+          1.0,
+          1.1,
+          1.1
+        ],
+        "g": [
+          1.0,
+          1.05,
+          1.1,
+          1.05
+        ],
+        "d": [
+          0,
+          0.5,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "idea": "Increase angle sensitivity, main engine boost, leg contact boost, reduce height.",
+        "s": [
+          1.0,
+          0.7,
+          1.0,
+          1.0,
+          1.1,
+          1.1,
+          1.2,
+          1.2
+        ],
+        "g": [
+          1.0,
+          1.0,
+          1.2,
+          1.0
+        ],
+        "d": [
+          0,
+          0,
+          2.0,
+          0
+        ]
+      },
+      {
+        "idea": "Slight increase all engine gains, moderate leg contacts, small main bias.",
+        "s": [
+          1.0,
+          0.75,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.15,
+          1.15
+        ],
+        "g": [
+          1.05,
+          1.1,
+          1.15,
+          1.1
+        ],
+        "d": [
+          0,
+          0.5,
+          1.5,
+          0.5
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      47
+    ],
+    [
+      2,
+      55
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      45
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      48
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "first-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      47
+    ],
+    [
+      2,
+      55
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      41
+    ],
+    [
+      3,
+      44
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      1,
+      47
+    ],
+    [
+      2,
+      49
+    ],
+    [
+      1,
+      51
+    ],
+    [
+      0,
+      43
+    ]
+  ]
+}

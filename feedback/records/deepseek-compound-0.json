@@ -1,0 +1,851 @@
+{
+  "first": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 342,
+      "completion_tokens": 494
+    },
+    "edits": [
+      {
+        "idea": "Scale up main engine logit to compensate for 80% power",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase vertical velocity penalty and add upward bias to counter stronger gravity",
+        "s": [
+          1,
+          1,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Add lateral drift correction for wind: scale horizontal position and vx, bias right engine for leftward wind",
+        "s": [
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          0.2,
+          0,
+          -0.2
+        ]
+      },
+      {
+        "idea": "Stabilize angle under turbulence: increase angular velocity sensitivity and bias main engine",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.3,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 674,
+      "completion_tokens": 491
+    },
+    "edits": [
+      {
+        "idea": "Scale main engine logit further and add vertical bias for stronger gravity",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.8,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Increase height and vx sensitivity to counter wind drift",
+        "s": [
+          1.5,
+          1.2,
+          1.5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1,
+          1.3
+        ],
+        "d": [
+          0,
+          0.2,
+          0,
+          -0.2
+        ]
+      },
+      {
+        "idea": "Boost angular velocity and angle response for turbulence",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.5,
+          2.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.4,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "idea": "Balance lateral thrust with wind: bias left engine positive, right negative",
+        "s": [
+          1.2,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          0.3,
+          0,
+          -0.3
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 998,
+      "completion_tokens": 352
+    },
+    "edits": [
+      {
+        "idea": "Increase height and vy sensitivity for stronger gravity, scale main engine",
+        "s": [
+          1,
+          1.5,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive lateral correction for wind: large position/vx scaling, asymmetric thrust bias",
+        "s": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.5,
+          1,
+          1.5
+        ],
+        "d": [
+          0,
+          0.4,
+          0,
+          -0.4
+        ]
+      },
+      {
+        "idea": "Strong angle/angular velocity damping for turbulence",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Combine gravity compensation with wind resistance: height/vy scaling and lateral biases",
+        "s": [
+          1.2,
+          1.8,
+          1.2,
+          1.4,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.4,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1.7,
+          1.3
+        ],
+        "d": [
+          0,
+          0.3,
+          0.3,
+          -0.3
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 715,
+      "completion_tokens": 335
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine logit and add upward bias to overcome weaker engine and stronger gravity",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          2.0,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Scale height and vertical velocity to land more softly under higher gravity",
+        "s": [
+          1,
+          1.5,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Counter wind by amplifying horizontal position and vx, bias left engine",
+        "s": [
+          2.0,
+          1,
+          2.0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1.5
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0.3
+        ]
+      },
+      {
+        "idea": "Increase angle sensitivity and add damping for turbulence",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 1056,
+      "completion_tokens": 509
+    },
+    "edits": [
+      {
+        "idea": "Combine wind compensation with stronger main engine and upward bias",
+        "s": [
+          1.5,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          2.0,
+          1.2
+        ],
+        "d": [
+          0,
+          0.2,
+          0.5,
+          -0.2
+        ]
+      },
+      {
+        "idea": "Scale height and vertical velocity for soft landing under stronger gravity, add angle damping",
+        "s": [
+          1,
+          1.5,
+          1,
+          1.5,
+          1,
+          2.0,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.3,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive horizontal correction for wind with left engine bias and stronger main",
+        "s": [
+          2.0,
+          1,
+          2.0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.8,
+          1.5
+        ],
+        "d": [
+          0,
+          0,
+          0.4,
+          0.3
+        ]
+      },
+      {
+        "idea": "Stabilize angle and vertical drift with turbulence compensation",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.2,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.4,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      1,
+      53
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      63
+    ],
+    [
+      2,
+      43
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      6,
+      64
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      2,
+      63
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      4,
+      61
+    ],
+    [
+      1,
+      16
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      1,
+      53
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      63
+    ],
+    [
+      2,
+      43
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      1,
+      56
+    ],
+    [
+      3,
+      57
+    ],
+    [
+      2,
+      63
+    ],
+    [
+      1,
+      35
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      0,
+      63
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      63
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}

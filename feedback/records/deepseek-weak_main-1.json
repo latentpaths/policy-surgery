@@ -1,0 +1,851 @@
+{
+  "first": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 325,
+      "completion_tokens": 457
+    },
+    "edits": [
+      {
+        "idea": "Scale down main engine logit to compensate for 75% power",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          0.75,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase sensitivity to vertical velocity to trigger main engine earlier",
+        "s": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Bias toward main engine to counteract reduced thrust",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce horizontal velocity weight to avoid overshoot with weaker main engine",
+        "s": [
+          0.5,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 620,
+      "completion_tokens": 464
+    },
+    "edits": [
+      {
+        "idea": "Scale down all engine logits to match reduced thrust dynamics",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          0.75,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase height and vertical velocity sensitivity for earlier main engine activation",
+        "s": [
+          1,
+          1.5,
+          1,
+          1.8,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Add main engine bias and reduce coast bias to favor firing",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce horizontal position and velocity influence to prevent drift with weaker main",
+        "s": [
+          0.6,
+          1,
+          0.7,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 917,
+      "completion_tokens": 317
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine logit further to counteract 75% power with adaptive scaling",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.33,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase angular velocity sensitivity to stabilize with weaker thrust",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Add negative bias to left/right engines to prioritize main engine",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          -0.5,
+          0,
+          -0.5
+        ]
+      },
+      {
+        "idea": "Scale down height and vertical velocity for gentler descent profile",
+        "s": [
+          1,
+          0.7,
+          1,
+          0.8,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 317
+    },
+    "edits": [
+      {
+        "idea": "Increase height and vertical velocity sensitivity to compensate for weaker main engine",
+        "s": [
+          1,
+          1,
+          1.5,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Add bias to main engine and reduce angular velocity influence for stability",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Scale down left/right engine logits to favor main engine use",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          0.8,
+          1,
+          0.8
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Increase horizontal position sensitivity to stay centered with reduced thrust",
+        "s": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "deepseek/deepseek-v4-flash",
+    "usage": {
+      "prompt_tokens": 984,
+      "completion_tokens": 318
+    },
+    "edits": [
+      {
+        "idea": "Combine height sensitivity and main engine bias for aggressive descent control",
+        "s": [
+          1,
+          1,
+          1.5,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Scale main engine logit down and add bias for net correct power",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          0.8,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce lateral sensitivity and increase vertical velocity gain",
+        "s": [
+          0.7,
+          1,
+          1.5,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Boost horizontal position and height sensitivity with main engine bias",
+        "s": [
+          1.5,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.8,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      48,
+      55
+    ],
+    [
+      56,
+      52
+    ],
+    [
+      52,
+      50
+    ],
+    [
+      33,
+      36
+    ],
+    [
+      48,
+      55
+    ],
+    [
+      53,
+      58
+    ],
+    [
+      53,
+      50
+    ],
+    [
+      35,
+      36
+    ],
+    [
+      57,
+      56
+    ],
+    [
+      43,
+      49
+    ],
+    [
+      58,
+      60
+    ],
+    [
+      46,
+      51
+    ]
+  ],
+  "first-scores": [
+    [
+      48,
+      55
+    ],
+    [
+      56,
+      52
+    ],
+    [
+      52,
+      50
+    ],
+    [
+      33,
+      36
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      56,
+      59
+    ],
+    [
+      53,
+      52
+    ],
+    [
+      54,
+      51
+    ],
+    [
+      58,
+      61
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      58,
+      56
+    ],
+    [
+      54,
+      55
+    ],
+    [
+      49,
+      49
+    ],
+    [
+      56,
+      63
+    ]
+  ]
+}

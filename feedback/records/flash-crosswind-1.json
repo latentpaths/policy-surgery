@@ -1,0 +1,891 @@
+{
+  "first": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 11733,
+      "prompt_tokens": 367,
+      "total_tokens": 12100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11398,
+        "text_tokens": 335
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify vx and angular velocity to react more strongly to wind-induced drift.",
+        "s": [
+          1,
+          1,
+          1.5,
+          1,
+          1,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Bias right engine and increase vx gain to counter persistent rightward wind.",
+        "s": [
+          1,
+          1,
+          1.3,
+          1,
+          1,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0.2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0.3
+        ]
+      },
+      {
+        "idea": "Amplify height and vy to allow earlier main engine correction under stronger turbulence.",
+        "s": [
+          1,
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Combine moderate vx amplification with right engine bias and reduced main engine bias to favor side correction.",
+        "s": [
+          1,
+          1,
+          1.4,
+          1,
+          1.2,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0.3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          -0.2,
+          0.4
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 13823,
+      "prompt_tokens": 700,
+      "total_tokens": 14523,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13453,
+        "text_tokens": 370
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify angular signals to stabilize against turbulence-induced rotation.",
+        "s": [
+          1,
+          1,
+          1.5,
+          1,
+          1.6,
+          1.7,
+          1.1,
+          1.1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Amplify landing signals and slightly bias main engine for earlier vertical correction.",
+        "s": [
+          1,
+          1.4,
+          1.1,
+          1.4,
+          1,
+          1,
+          1.3,
+          1.3
+        ],
+        "b": [
+          0,
+          -0.05,
+          0,
+          -0.05,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.05,
+          0
+        ]
+      },
+      {
+        "idea": "Amplify drift and rotation signals; symmetric side-engine gain for wind counter.",
+        "s": [
+          1,
+          1,
+          1.6,
+          1.2,
+          1.5,
+          1.6,
+          1.2,
+          1.2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Combined vertical and tilt sensitivity with main/side engine boost for adaptive wind correction.",
+        "s": [
+          1,
+          1.3,
+          1.1,
+          1.3,
+          1.4,
+          1.5,
+          1.2,
+          1.2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.2,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 10989,
+      "prompt_tokens": 1064,
+      "total_tokens": 12053,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10622,
+        "text_tokens": 367
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Aggressive horizontal/rotational sensitivity to counter wind and turbulence.",
+        "s": [
+          1.5,
+          1.3,
+          2.0,
+          1.3,
+          2.0,
+          2.0,
+          1.2,
+          1.2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Balanced strong correction for drift, rotation, and landing with mild main engine assist.",
+        "s": [
+          1.5,
+          1.5,
+          1.8,
+          1.5,
+          1.8,
+          1.8,
+          1.4,
+          1.4
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.1,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          0.05,
+          0
+        ]
+      },
+      {
+        "idea": "Focus on vertical stability and landing signals under turbulence.",
+        "s": [
+          1.2,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Conservative symmetric sensitivity increase to retain normal performance.",
+        "s": [
+          1.1,
+          1.1,
+          1.3,
+          1.1,
+          1.3,
+          1.3,
+          1.1,
+          1.1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 12938,
+      "prompt_tokens": 746,
+      "total_tokens": 13684,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12589,
+        "text_tokens": 349
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 640
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify vx only to react more strongly to rightward wind drift while leaving angular velocity nominal.",
+        "s": [
+          1,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Mildly amplify vx and angle to induce tilt correction, with a tiny left-engine bias to counter rightward wind.",
+        "s": [
+          1,
+          1,
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0.05,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Add slight negative angle bias so policy perceives rightward tilt and fires left engine to counter wind; amplify vx.",
+        "s": [
+          1,
+          1,
+          1.4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          -0.05,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Stronger vx and angle amplification to force main-engine tilt into the wind while avoiding angular-velocity scaling.",
+        "s": [
+          1,
+          1,
+          1.8,
+          1,
+          1.5,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 9311,
+      "prompt_tokens": 1118,
+      "total_tokens": 10429,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8945,
+        "text_tokens": 366
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Vertical scaling plus right-engine responsiveness to counter rightward wind while preserving normal landings.",
+        "s": [
+          1,
+          1.35,
+          1.3,
+          1.35,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Stronger vertical stabilization with moderate vx amplification and right-engine logit boost for wind correction.",
+        "s": [
+          1,
+          1.3,
+          1.4,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Balanced height/vy/vx scaling plus slight tilt and main-engine responsiveness for turbulence.",
+        "s": [
+          1,
+          1.25,
+          1.35,
+          1.25,
+          1.05,
+          1.05,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.05,
+          1.15
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Conservative vertical support with stronger right-engine margin and tiny right bias to fight persistent drift.",
+        "s": [
+          1,
+          1.3,
+          1.35,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1.25
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0.03
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      10,
+      49
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      2,
+      57
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      6,
+      43
+    ],
+    [
+      6,
+      54
+    ],
+    [
+      5,
+      44
+    ],
+    [
+      5,
+      44
+    ],
+    [
+      6,
+      47
+    ],
+    [
+      6,
+      54
+    ],
+    [
+      4,
+      53
+    ],
+    [
+      11,
+      54
+    ]
+  ],
+  "first-scores": [
+    [
+      10,
+      49
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      2,
+      57
+    ],
+    [
+      9,
+      1
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      10,
+      55
+    ],
+    [
+      7,
+      49
+    ],
+    [
+      5,
+      35
+    ],
+    [
+      6,
+      45
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      7,
+      58
+    ],
+    [
+      7,
+      57
+    ],
+    [
+      7,
+      58
+    ],
+    [
+      8,
+      59
+    ]
+  ]
+}

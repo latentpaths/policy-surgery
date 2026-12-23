@@ -1,0 +1,851 @@
+{
+  "first": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 355,
+      "completion_tokens": 5125
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine logit and vertical velocity sensitivity to compensate for weaker thrust.",
+        "s": [
+          1,
+          1,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "idea": "Increase altitude and vertical speed perception to better time main engine burns.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.3,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "idea": "Enhance attitude control and lateral thrust to maintain orientation with reduced main engine.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "idea": "Globally increase input sensitivity and main engine output to handle weaker thrust.",
+        "s": [
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.4,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 690,
+      "completion_tokens": 4772
+    },
+    "edits": [
+      {
+        "idea": "Boost vertical velocity and altitude perception, add height bias, increase main engine logit to compensate for weaker thrust.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.4,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "idea": "Enhance attitude control and side thrust to maintain orientation with reduced main engine power.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1,
+          1.2
+        ],
+        "d": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "idea": "Increase horizontal and vertical velocity sensitivity to better plan descent trajectory, boost main engine output.",
+        "s": [
+          1.2,
+          1,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.35,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      },
+      {
+        "idea": "Globally increase input sensitivity and main engine output to handle weaker thrust, with modest side thrust increase for drift.",
+        "s": [
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1,
+          1.1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.25,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1051,
+      "completion_tokens": 4963
+    },
+    "edits": [
+      {
+        "idea": "Boost vertical velocity and height sensitivity, increase main engine logit to compensate for weaker thrust.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.4,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0.2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.5,
+          0
+        ]
+      },
+      {
+        "idea": "Enhance attitude control and side thrust to maintain orientation with reduced main engine power.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1.4,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1,
+          1.3
+        ],
+        "d": [
+          0.5,
+          0,
+          0,
+          0.5
+        ]
+      },
+      {
+        "idea": "Increase horizontal position and velocity sensitivity, boost side thruster output to correct drift.",
+        "s": [
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1,
+          1.2
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Globally increase input sensitivity and main engine output, with modest side thrust increase for drift correction.",
+        "s": [
+          1.15,
+          1.15,
+          1.15,
+          1.15,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.35,
+          1.1
+        ],
+        "d": [
+          0,
+          0,
+          1.5,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 8856
+    },
+    "edits": [
+      {
+        "idea": "Boost main engine output and vertical sensing to compensate for weaker thrust.",
+        "s": [
+          1,
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "idea": "Increase vertical and side thrust sensitivity for better drift control.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.4,
+          1.1
+        ],
+        "d": [
+          0,
+          0.5,
+          2,
+          0.5
+        ]
+      },
+      {
+        "idea": "Moderate global input scaling with stronger main engine output.",
+        "s": [
+          1.05,
+          1.05,
+          1.05,
+          1.05,
+          1.05,
+          1.05,
+          1.05,
+          1.05
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.5,
+          0
+        ]
+      },
+      {
+        "idea": "Enhance leg contact detection and vertical velocity for earlier landing detection.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.2,
+          1,
+          1,
+          1.5,
+          1.5
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.5,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1090,
+      "completion_tokens": 6541
+    },
+    "edits": [
+      {
+        "idea": "Boost vertical velocity and height sensitivity, and significantly increase main engine logit to compensate for weaker thrust.",
+        "s": [
+          1,
+          1.3,
+          1,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.8,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          3.5,
+          0
+        ]
+      },
+      {
+        "idea": "Increase horizontal position and velocity scaling and enhance lateral thrust for better drift control.",
+        "s": [
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1.4,
+          1.2
+        ],
+        "d": [
+          0,
+          0.5,
+          0,
+          0.5
+        ]
+      },
+      {
+        "idea": "Increase leg contact sensitivity and main engine output to detect landing earlier and maintain thrust.",
+        "s": [
+          1,
+          1.2,
+          1,
+          1.3,
+          1,
+          1,
+          2,
+          2
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "idea": "Add negative bias to angle and angular velocity to keep lander upright, increase vertical control, and boost main engine.",
+        "s": [
+          1,
+          1,
+          1,
+          1.4,
+          1.2,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.7,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          2.5,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      49,
+      50
+    ],
+    [
+      57,
+      57
+    ],
+    [
+      26,
+      32
+    ],
+    [
+      53,
+      57
+    ],
+    [
+      58,
+      63
+    ],
+    [
+      28,
+      25
+    ],
+    [
+      54,
+      62
+    ],
+    [
+      34,
+      36
+    ],
+    [
+      54,
+      60
+    ],
+    [
+      35,
+      38
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      53,
+      54
+    ]
+  ],
+  "first-scores": [
+    [
+      49,
+      50
+    ],
+    [
+      57,
+      57
+    ],
+    [
+      26,
+      32
+    ],
+    [
+      53,
+      57
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      49,
+      51
+    ],
+    [
+      40,
+      48
+    ],
+    [
+      49,
+      55
+    ],
+    [
+      56,
+      54
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      50,
+      43
+    ],
+    [
+      55,
+      58
+    ],
+    [
+      45,
+      51
+    ],
+    [
+      0,
+      0
+    ]
+  ]
+}

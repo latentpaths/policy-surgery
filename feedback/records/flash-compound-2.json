@@ -1,0 +1,885 @@
+{
+  "first": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 29486,
+      "prompt_tokens": 382,
+      "total_tokens": 29868,
+      "completion_tokens_details": {
+        "reasoning_tokens": 29143,
+        "text_tokens": 343
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Mild main-engine bias to compensate 20% power loss and stronger gravity.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "idea": "Scale height down and vy up to brake earlier under stronger gravity/weaker engine.",
+        "s": [
+          1,
+          0.95,
+          1,
+          1.05,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Boost response to x, vx, angle, and angular velocity to counter wind and turbulence.",
+        "s": [
+          1.4,
+          1,
+          1.4,
+          1,
+          1.4,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Combined moderate vertical and horizontal boosts with mild main-engine bias for changed physics.",
+        "s": [
+          1.3,
+          0.95,
+          1.3,
+          1.05,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.05,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 10787,
+      "prompt_tokens": 723,
+      "total_tokens": 11510,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10437,
+        "text_tokens": 350
+      }
+    },
+    "edits": [
+      {
+        "idea": "Pure main-engine bias to compensate 80% thrust and stronger gravity.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.35,
+          0
+        ]
+      },
+      {
+        "idea": "Scale height down and vy up to brake earlier under stronger gravity/weaker engine.",
+        "s": [
+          1,
+          0.9,
+          1,
+          1.1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      },
+      {
+        "idea": "Boost x/vx/angle/angular velocity to counter wind and turbulence; mild main bias.",
+        "s": [
+          1.3,
+          1,
+          1.3,
+          1,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      },
+      {
+        "idea": "Balanced moderate adaptation to gravity, thrust, wind, and turbulence.",
+        "s": [
+          1.25,
+          0.95,
+          1.25,
+          1.05,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.15,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.15,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 9811,
+      "prompt_tokens": 1067,
+      "total_tokens": 10878,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9404,
+        "text_tokens": 407
+      }
+    },
+    "edits": [
+      {
+        "idea": "Balanced adaptation to weaker main thrust, stronger gravity, and wind/turbulence.",
+        "s": [
+          1.3,
+          0.93,
+          1.3,
+          1.08,
+          1.35,
+          1.35,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.12,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.18,
+          0
+        ]
+      },
+      {
+        "idea": "Strong main-engine bias and thrust gain to offset 80% power and -11.5 gravity.",
+        "s": [
+          1.15,
+          0.9,
+          1.15,
+          1.1,
+          1.15,
+          1.15,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.2,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive wind/turbulence response with moderate main-engine compensation.",
+        "s": [
+          1.5,
+          0.95,
+          1.5,
+          1.05,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.05,
+          1.05,
+          1.15,
+          1.05
+        ],
+        "d": [
+          0,
+          0,
+          0.15,
+          0
+        ]
+      },
+      {
+        "idea": "Shift height/vy downward to brake earlier under stronger gravity, plus main thrust and lateral response.",
+        "s": [
+          1.2,
+          0.95,
+          1.2,
+          1.05,
+          1.2,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.1,
+          0,
+          -0.1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.15,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.2,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 16190,
+      "prompt_tokens": 769,
+      "total_tokens": 16959,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15823,
+        "text_tokens": 367
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 704
+      }
+    },
+    "edits": [
+      {
+        "idea": "Amplify main and side-engine logits to increase control authority under weaker engine and wind.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.2,
+          1.5,
+          2,
+          1.5
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Scale horizontal/angular inputs and amplify side engines to counter wind and turbulence.",
+        "s": [
+          1.4,
+          1,
+          1.4,
+          1,
+          1.4,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.2,
+          1.6,
+          1.8,
+          1.6
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Mild height/vy scaling plus main boost to brake earlier for stronger gravity and weaker engine.",
+        "s": [
+          1,
+          0.98,
+          1,
+          1.05,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.2,
+          1.4,
+          2,
+          1.4
+        ],
+        "d": [
+          0,
+          0,
+          0.05,
+          0
+        ]
+      },
+      {
+        "idea": "Combined horizontal, vertical, and main-engine boosts for changed physics.",
+        "s": [
+          1.4,
+          0.98,
+          1.4,
+          1.05,
+          1.4,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1.2,
+          1.6,
+          2.2,
+          1.6
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 9571,
+      "prompt_tokens": 1158,
+      "total_tokens": 10729,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9193,
+        "text_tokens": 378
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Moderate amplification of horizontal and angular inputs to counter wind/turbulence, preserving base control.",
+        "s": [
+          1.8,
+          1.0,
+          1.8,
+          1.0,
+          1.8,
+          1.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Stronger horizontal/angular gains plus mild vertical braking for stronger gravity and weaker main engine.",
+        "s": [
+          2.0,
+          0.95,
+          2.0,
+          1.05,
+          1.8,
+          1.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive horizontal/angular amplification to resist wind, with small main-engine bias to compensate power loss.",
+        "s": [
+          2.2,
+          1.0,
+          2.2,
+          1.0,
+          1.6,
+          1.6,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Balanced moderate scaling of all disturbance inputs and mild main-engine bias for robustness across normal and changed physics.",
+        "s": [
+          1.6,
+          0.97,
+          1.6,
+          1.03,
+          1.6,
+          1.6,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.15,
+          0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      1,
+      56
+    ],
+    [
+      1,
+      53
+    ],
+    [
+      4,
+      57
+    ],
+    [
+      3,
+      55
+    ],
+    [
+      0,
+      53
+    ],
+    [
+      1,
+      52
+    ],
+    [
+      2,
+      54
+    ],
+    [
+      2,
+      53
+    ],
+    [
+      5,
+      48
+    ],
+    [
+      2,
+      55
+    ],
+    [
+      2,
+      57
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "first-scores": [
+    [
+      1,
+      56
+    ],
+    [
+      1,
+      53
+    ],
+    [
+      4,
+      57
+    ],
+    [
+      3,
+      55
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      1,
+      54
+    ],
+    [
+      1,
+      58
+    ],
+    [
+      0,
+      57
+    ],
+    [
+      1,
+      47
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      2,
+      54
+    ],
+    [
+      3,
+      58
+    ],
+    [
+      1,
+      62
+    ],
+    [
+      4,
+      55
+    ]
+  ]
+}

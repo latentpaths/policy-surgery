@@ -1,0 +1,882 @@
+{
+  "first": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 12275,
+      "prompt_tokens": 382,
+      "total_tokens": 12657,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11849,
+        "text_tokens": 426
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Mild main/height boost: slightly earlier main and higher vertical sensitivity",
+        "s": [
+          1,
+          0.95,
+          1.1,
+          1.2,
+          1.1,
+          1.1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.02,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.98,
+          1.0,
+          1.15,
+          1.0
+        ],
+        "d": [
+          0,
+          0,
+          0.1,
+          0
+        ]
+      },
+      {
+        "idea": "Moderate main/engine boost with modest height trigger and lateral sensitivity",
+        "s": [
+          1,
+          0.9,
+          1.2,
+          1.3,
+          1.2,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.05,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.95,
+          1.05,
+          1.3,
+          1.05
+        ],
+        "d": [
+          -0.05,
+          0.05,
+          0.2,
+          0.05
+        ]
+      },
+      {
+        "idea": "Wind/lateral correction: increase horizontal, angle, and angular-velocity response",
+        "s": [
+          1,
+          0.95,
+          1.5,
+          1.3,
+          1.4,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.02,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.95,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "d": [
+          -0.05,
+          0.15,
+          0.15,
+          0.15
+        ]
+      },
+      {
+        "idea": "Combined aggressive: stronger main and lateral control with earlier vertical response",
+        "s": [
+          1,
+          0.9,
+          1.4,
+          1.4,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.05,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          1.15,
+          1.4,
+          1.15
+        ],
+        "d": [
+          -0.1,
+          0.1,
+          0.3,
+          0.1
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 15450,
+      "prompt_tokens": 806,
+      "total_tokens": 16256,
+      "completion_tokens_details": {
+        "reasoning_tokens": 15015,
+        "text_tokens": 435
+      }
+    },
+    "edits": [
+      {
+        "idea": "Extreme vertical compensator: earlier/harder main for weaker engine and stronger gravity",
+        "s": [
+          1,
+          0.8,
+          1.2,
+          1.7,
+          1.15,
+          1.15,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.12,
+          0,
+          -0.1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          1.05,
+          1.65,
+          1.05
+        ],
+        "d": [
+          -0.15,
+          0,
+          0.4,
+          0
+        ]
+      },
+      {
+        "idea": "Balanced combined: vertical lead plus lateral wind correction",
+        "s": [
+          1.1,
+          0.88,
+          1.5,
+          1.5,
+          1.35,
+          1.35,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.06,
+          0,
+          -0.05,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.92,
+          1.15,
+          1.45,
+          1.15
+        ],
+        "d": [
+          -0.1,
+          0,
+          0.25,
+          0
+        ]
+      },
+      {
+        "idea": "Lateral wind stabilizer: strong horizontal, angle, and angular-velocity response",
+        "s": [
+          1.3,
+          0.94,
+          1.85,
+          1.35,
+          1.7,
+          1.7,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.04,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          1.45,
+          1.25,
+          1.45
+        ],
+        "d": [
+          -0.1,
+          0,
+          0.1,
+          0
+        ]
+      },
+      {
+        "idea": "Conservative robust: modest vertical lead to protect normal performance",
+        "s": [
+          1,
+          0.93,
+          1.3,
+          1.4,
+          1.2,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.03,
+          0,
+          -0.03,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.98,
+          1.1,
+          1.3,
+          1.1
+        ],
+        "d": [
+          -0.04,
+          0,
+          0.15,
+          0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 8963,
+      "prompt_tokens": 1235,
+      "total_tokens": 10198,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8530,
+        "text_tokens": 433
+      }
+    },
+    "edits": [
+      {
+        "idea": "Safe conservative lift and lateral correction",
+        "s": [
+          1,
+          0.95,
+          1.1,
+          1.15,
+          1.1,
+          1.1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.03,
+          0,
+          -0.02,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.99,
+          1.03,
+          1.08,
+          1.03
+        ],
+        "d": [
+          -0.02,
+          0.01,
+          0.05,
+          0.01
+        ]
+      },
+      {
+        "idea": "Balanced vertical and lateral adjustment",
+        "s": [
+          1,
+          0.9,
+          1.45,
+          1.45,
+          1.35,
+          1.35,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.05,
+          0,
+          -0.04,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.95,
+          1.12,
+          1.28,
+          1.12
+        ],
+        "d": [
+          -0.06,
+          0.06,
+          0.18,
+          0.06
+        ]
+      },
+      {
+        "idea": "Wind-focused lateral stabilizer with moderate lift",
+        "s": [
+          1,
+          0.88,
+          1.6,
+          1.4,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.06,
+          0,
+          -0.04,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.94,
+          1.2,
+          1.3,
+          1.2
+        ],
+        "d": [
+          -0.07,
+          0.08,
+          0.18,
+          0.08
+        ]
+      },
+      {
+        "idea": "Aggressive vertical compensator for weaker main and stronger gravity",
+        "s": [
+          1,
+          0.84,
+          1.3,
+          1.65,
+          1.2,
+          1.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.09,
+          0,
+          -0.07,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          1.05,
+          1.5,
+          1.05
+        ],
+        "d": [
+          -0.1,
+          0,
+          0.3,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 21753,
+      "prompt_tokens": 852,
+      "total_tokens": 22605,
+      "completion_tokens_details": {
+        "reasoning_tokens": 21319,
+        "text_tokens": 434
+      }
+    },
+    "edits": [
+      {
+        "idea": "Balanced vy scaling with mild bias to preserve normal while boosting main in changed physics",
+        "s": [
+          1.0,
+          0.95,
+          1.3,
+          1.5,
+          1.3,
+          1.3,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.02,
+          0,
+          0.2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.1,
+          1
+        ],
+        "d": [
+          0.1,
+          0,
+          0.15,
+          0
+        ]
+      },
+      {
+        "idea": "Aggressive main boost via stronger vy scaling and output gain, with lateral sensitivity",
+        "s": [
+          1.0,
+          0.95,
+          1.5,
+          2.0,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          -0.02,
+          0,
+          0.3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.95,
+          0.95,
+          1.2,
+          0.95
+        ],
+        "d": [
+          0.1,
+          0,
+          0.3,
+          0
+        ]
+      },
+      {
+        "idea": "Lateral correction focus for wind/turbulence with moderate main boost",
+        "s": [
+          1.0,
+          1.0,
+          2.0,
+          1.8,
+          2.0,
+          2.0,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0.2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.1,
+          1.15,
+          1.1
+        ],
+        "d": [
+          0.1,
+          0.05,
+          0.25,
+          0.05
+        ]
+      },
+      {
+        "idea": "Height-compensated aggressive main: scale height up and bias positive to delay normal main while vy scaling drives earlier main in changed",
+        "s": [
+          1.0,
+          1.1,
+          1.5,
+          2.5,
+          1.5,
+          1.5,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0.05,
+          0,
+          0.5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          0.9,
+          1.4,
+          0.9
+        ],
+        "d": [
+          0.1,
+          0,
+          0.6,
+          0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "naive-n0.5-flash",
+    "usage": {
+      "completion_tokens": 9505,
+      "prompt_tokens": 1308,
+      "total_tokens": 10813,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8967,
+        "text_tokens": 538
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 320
+      }
+    },
+    "edits": [
+      {
+        "idea": "Mild main/vertical boost: slightly earlier main and stronger thrust for weaker engine, preserving normal.",
+        "s": [
+          1.0,
+          0.95,
+          1.15,
+          1.25,
+          1.1,
+          1.1,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          -0.02,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.98,
+          1.0,
+          1.2,
+          1.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.12,
+          0.0
+        ]
+      },
+      {
+        "idea": "Height/vy threshold: delay main in normal, allow changed's faster descent to trigger stronger main.",
+        "s": [
+          1.0,
+          1.0,
+          1.15,
+          1.3,
+          1.05,
+          1.05,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.03,
+          0.0,
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.96,
+          1.0,
+          1.25,
+          1.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "idea": "Balanced lateral/main: moderate vx/angle response for wind, mild main boost.",
+        "s": [
+          1.0,
+          0.97,
+          1.25,
+          1.3,
+          1.2,
+          1.2,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          -0.01,
+          0.0,
+          0.02,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.95,
+          1.08,
+          1.18,
+          1.08
+        ],
+        "d": [
+          0.0,
+          0.05,
+          0.12,
+          0.05
+        ]
+      },
+      {
+        "idea": "Strong main boost via vy scaling with positive bias; fast descents trigger main, matching changed gravity.",
+        "s": [
+          1.0,
+          0.95,
+          1.2,
+          1.5,
+          1.1,
+          1.1,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          -0.02,
+          0.0,
+          0.1,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.9,
+          1.0,
+          1.3,
+          1.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.18,
+          0.0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      2,
+      52
+    ],
+    [
+      2,
+      46
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      3,
+      44
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      42
+    ],
+    [
+      1,
+      48
+    ],
+    [
+      4,
+      49
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      3,
+      42
+    ],
+    [
+      5,
+      42
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      2,
+      52
+    ],
+    [
+      2,
+      46
+    ],
+    [
+      3,
+      45
+    ],
+    [
+      3,
+      44
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      1,
+      33
+    ],
+    [
+      0,
+      34
+    ],
+    [
+      1,
+      28
+    ],
+    [
+      1,
+      24
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      2,
+      57
+    ],
+    [
+      2,
+      53
+    ],
+    [
+      1,
+      50
+    ],
+    [
+      2,
+      52
+    ]
+  ]
+}

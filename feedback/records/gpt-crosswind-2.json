@@ -1,0 +1,799 @@
+{
+  "first": {
+    "model": "openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 381,
+      "completion_tokens": 1284
+    },
+    "edits": [
+      {
+        "idea": "Amplify response to horizontal offset and tilt to counter strong wind",
+        "s": [
+          2.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Dampen vertical velocity influence and main\u2011engine thrust to avoid overshoot under turbulence",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          0.8,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.8,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Increase angular\u2011velocity sensitivity and side\u2011engine gain to correct spin caused by wind",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.0,
+          1.2
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Add a small negative bias to the coast action to encourage active control when wind pushes the lander",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d": [
+          -0.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 887,
+      "completion_tokens": 1358
+    },
+    "edits": [
+      {
+        "idea": "Boost horizontal offset and angle sensitivity to counter strong wind, and increase side\u2011engine influence",
+        "s": [
+          2.5,
+          1.0,
+          1.0,
+          1.0,
+          2.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "g": [
+          0.0,
+          1.5,
+          1.0,
+          1.5
+        ]
+      },
+      {
+        "idea": "Dampen vertical speed and main\u2011engine thrust to avoid turbulence\u2011induced bounce, add slight negative coast bias to keep control active",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          0.7,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "d": [
+          -0.3,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Bias left engine forward (wind pushes right) and add stronger angular\u2011velocity response",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0
+        ],
+        "d": [
+          0.0,
+          0.4,
+          0.0,
+          -0.2
+        ]
+      },
+      {
+        "idea": "Moderate scaling on position & angle with a small positive main\u2011engine bias for safety margins",
+        "s": [
+          1.5,
+          1.0,
+          1.0,
+          1.0,
+          1.5,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          1.2,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.2,
+          0.0
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 1235,
+      "completion_tokens": 1582
+    },
+    "edits": [
+      {
+        "idea": "Boost left engine gain and angular\u2011velocity scaling to counter rightward wind",
+        "s": [
+          1.0,
+          1.0,
+          1.2,
+          1.0,
+          1.0,
+          3.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          1.5,
+          0.0,
+          0.0
+        ],
+        "d": [
+          -0.2,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Dampen vertical speed and lower main\u2011engine thrust to avoid turbulence\u2011induced bounce",
+        "s": [
+          1.0,
+          0.9,
+          1.0,
+          0.6,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.5,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          -0.2,
+          0.0
+        ]
+      },
+      {
+        "idea": "Increase sensitivity to horizontal offset, angle and side\u2011engine gains symmetrically",
+        "s": [
+          2.0,
+          1.0,
+          1.3,
+          1.0,
+          2.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          1.2,
+          1.0,
+          1.2
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Add small positive main\u2011engine bias for safety while moderating side\u2011engine influence",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.5,
+          1.1,
+          0.5
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.2,
+          0.0
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 928,
+      "completion_tokens": 1471
+    },
+    "edits": [
+      {
+        "idea": "Boost horizontal offset and angle response; add constant left\u2011engine bias to counter rightward wind",
+        "s": [
+          2.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Dampen vertical\u2011velocity influence and main\u2011engine thrust; slight negative coast bias to keep active control",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          0.7,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.6,
+          0.0
+        ],
+        "d": [
+          -0.2,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Increase angular\u2011velocity scaling and right\u2011engine gain; small right\u2011engine bias for spin correction",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          2.5,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.0,
+          1.5
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.1
+        ]
+      },
+      {
+        "idea": "Uniformly amplify all state signals; moderate side\u2011engine gains and stronger main\u2011engine gain for turbulence handling",
+        "s": [
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.5,
+          0.8,
+          0.5
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "openai/gpt-oss-120b",
+    "usage": {
+      "prompt_tokens": 1479,
+      "completion_tokens": 1360
+    },
+    "edits": [
+      {
+        "idea": "Strong left-engine gain and high horizontal offset scaling to push back against rightward wind",
+        "s": [
+          3.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Boost angular\u2011velocity scaling and right\u2011engine gain with slight right bias to damp spin from turbulence",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          3.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0,
+          0.0,
+          1.5
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.2
+        ]
+      },
+      {
+        "idea": "Add negative coast bias and increase main\u2011engine gain to maintain altitude under vertical jitter",
+        "s": [
+          1.0,
+          1.0,
+          1.0,
+          0.9,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          -0.5,
+          0.0,
+          1.2,
+          0.0
+        ],
+        "d": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "idea": "Uniformly amplify all state signals and give modest side\u2011engine gains plus a small constant left bias for steady correction",
+        "s": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.0,
+          1.0
+        ],
+        "b": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.5,
+          0.8,
+          0.5
+        ],
+        "d": [
+          0.0,
+          0.1,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      60
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ]
+}

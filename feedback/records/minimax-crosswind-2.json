@@ -1,0 +1,851 @@
+{
+  "first": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 359,
+      "completion_tokens": 5915
+    },
+    "edits": [
+      {
+        "idea": "Reduce sensitivity to horizontal state (pos, vx) to mitigate wind effect, boost main engine output to counteract vertical drift.",
+        "s": [
+          0.5,
+          1,
+          0.5,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Add horizontal position and angle biases to anticipate wind push, boost side thrusters to correct drift.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          2.0,
+          0,
+          0,
+          0,
+          0.5,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1,
+          1.3
+        ],
+        "d": [
+          0,
+          0.2,
+          0,
+          0.2
+        ]
+      },
+      {
+        "idea": "Reduce angle sensitivity, add angular velocity bias, boost main engine to maintain altitude against wind.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.2,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1.5,
+          1
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Reduce leg contact reliance, increase engine action scaling, discourage coast to keep thrust active against wind.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0.5,
+          0.5
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.8,
+          1.2,
+          1.2,
+          1.2
+        ],
+        "d": [
+          -0.5,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "blind2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 723,
+      "completion_tokens": 13728
+    },
+    "edits": [
+      {
+        "idea": "Reduce horizontal sensitivity, boost vertical, heavy main engine, reduce coast.",
+        "s": [
+          0.2,
+          1.5,
+          0.2,
+          1.5,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.5,
+          1,
+          2.0,
+          1
+        ],
+        "d": [
+          -0.5,
+          0,
+          1.0,
+          0
+        ]
+      },
+      {
+        "idea": "Add vx bias, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          2.0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1.5,
+          1.8,
+          1.5
+        ],
+        "d": [
+          -0.3,
+          0.5,
+          0.8,
+          0.5
+        ]
+      },
+      {
+        "idea": "Zero leg contacts, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.5,
+          1.6,
+          1.8,
+          1.6
+        ],
+        "d": [
+          -0.5,
+          0.6,
+          0.8,
+          0.6
+        ]
+      },
+      {
+        "idea": "Reduce angle/angular scaling, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.2,
+          0.2,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1.4,
+          1.8,
+          1.4
+        ],
+        "d": [
+          -0.3,
+          0.4,
+          0.8,
+          0.4
+        ]
+      }
+    ]
+  },
+  "blind3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1095,
+      "completion_tokens": 7540
+    },
+    "edits": [
+      {
+        "idea": "Increase horizontal position and velocity scaling, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1.3,
+          1,
+          1.3,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1.5,
+          1.3,
+          1.5
+        ],
+        "d": [
+          -0.3,
+          0.2,
+          0.1,
+          0.2
+        ]
+      },
+      {
+        "idea": "Increase vertical velocity scaling, boost main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1.4,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1,
+          1.6,
+          1
+        ],
+        "d": [
+          -0.3,
+          0,
+          0.4,
+          0
+        ]
+      },
+      {
+        "idea": "Increase angular velocity scaling, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1.4,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1.5,
+          1.3,
+          1.5
+        ],
+        "d": [
+          -0.3,
+          0.2,
+          0.1,
+          0.2
+        ]
+      },
+      {
+        "idea": "Add bias to horizontal position to anticipate wind direction, boost side engines, moderate main engine, reduce coast.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          1.0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.6,
+          1.5,
+          1.3,
+          1.5
+        ],
+        "d": [
+          -0.3,
+          0.2,
+          0.1,
+          0.2
+        ]
+      }
+    ]
+  },
+  "feedback2": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 763,
+      "completion_tokens": 14684
+    },
+    "edits": [
+      {
+        "idea": "Reduce horizontal state sensitivity, boost side thrusters to counteract wind.",
+        "s": [
+          0.4,
+          1,
+          0.4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1.2,
+          1.3
+        ],
+        "d": [
+          0,
+          0.1,
+          0,
+          0.1
+        ]
+      },
+      {
+        "idea": "Small horizontal bias to anticipate wind, increase side engine scaling.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0.3,
+          0,
+          0,
+          0,
+          0,
+          0.1,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.4,
+          1.3,
+          1.4
+        ],
+        "d": [
+          0,
+          0.2,
+          0,
+          0.2
+        ]
+      },
+      {
+        "idea": "Moderately reduce angle sensitivity, boost main engine to maintain altitude, moderate side engine scaling.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.2,
+          1.5,
+          1.2
+        ],
+        "d": [
+          0,
+          0,
+          0.5,
+          0
+        ]
+      },
+      {
+        "idea": "Heavily reduce horizontal sensitivity, strongly boost main and side engines, reduce coast bias.",
+        "s": [
+          0.35,
+          1,
+          0.35,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          0.9,
+          1.4,
+          1.5,
+          1.4
+        ],
+        "d": [
+          -0.1,
+          0.2,
+          0.5,
+          0.2
+        ]
+      }
+    ]
+  },
+  "feedback3": {
+    "model": "minimax/minimax-m2.5",
+    "usage": {
+      "prompt_tokens": 1145,
+      "completion_tokens": 13702
+    },
+    "edits": [
+      {
+        "idea": "Increase side engine scaling to 1.3 and add small side bias to counteract wind while preserving normal performance.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.3,
+          1.5,
+          1.3
+        ],
+        "d": [
+          0,
+          0.1,
+          0.5,
+          0.1
+        ]
+      },
+      {
+        "idea": "Increase side engine scaling to 1.4 and add larger side bias for stronger wind correction, maintain main engine scaling.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.4,
+          1.5,
+          1.4
+        ],
+        "d": [
+          0,
+          0.2,
+          0.5,
+          0.2
+        ]
+      },
+      {
+        "idea": "Reduce angle sensitivity to 0.6 while increasing side engine scaling to 1.35 to handle wind-induced rotation.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.6,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.35,
+          1.5,
+          1.35
+        ],
+        "d": [
+          0,
+          0.15,
+          0.5,
+          0.15
+        ]
+      },
+      {
+        "idea": "Add small horizontal bias to anticipate wind and modestly increase side engine scaling to 1.25.",
+        "s": [
+          1,
+          1,
+          1,
+          1,
+          0.8,
+          0.8,
+          1,
+          1
+        ],
+        "b": [
+          0.1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "g": [
+          1,
+          1.25,
+          1.5,
+          1.25
+        ],
+        "d": [
+          0,
+          0.1,
+          0.5,
+          0.1
+        ]
+      }
+    ]
+  },
+  "blind-scores": [
+    [
+      6,
+      31
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      30
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "first-scores": [
+    [
+      6,
+      31
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      12
+    ]
+  ],
+  "feedback2-scores": [
+    [
+      8,
+      20
+    ],
+    [
+      5,
+      53
+    ],
+    [
+      7,
+      57
+    ],
+    [
+      6,
+      12
+    ]
+  ],
+  "feedback3-scores": [
+    [
+      6,
+      55
+    ],
+    [
+      8,
+      54
+    ],
+    [
+      7,
+      56
+    ],
+    [
+      6,
+      63
+    ]
+  ]
+}

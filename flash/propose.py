@@ -7,7 +7,7 @@ import urllib.request
 from pathlib import Path
 
 
-def ask(prompt, *, interactive=False):
+def ask(prompt, *, interactive=False, temperature=0.3, max_tokens=8192):
     payload = {
         "model": "naive-n0.5-flash",
         "messages": [{"role": "user", "content": prompt}],
@@ -16,7 +16,7 @@ def ask(prompt, *, interactive=False):
         "max_tokens": 32768,
     }
     if interactive:
-        payload.update(messages=prompt, max_tokens=8192, temperature=0.3)
+        payload.update(messages=prompt, max_tokens=max_tokens, temperature=temperature)
     req = urllib.request.Request(
         "https://api.naive.ai/v1/chat/completions",
         json.dumps(payload).encode(),
