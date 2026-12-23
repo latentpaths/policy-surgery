@@ -1,0 +1,30 @@
+{
+  "request": {
+    "model": "naive-n0.5-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Edit a frozen 8-64-64-4 tanh PPO LunarLander-v3 actor. Gym default dynamics, deterministic argmax. Win = both feet on pad at rest, no crash. Observations x,y,vx,vy,angle,angular velocity,left/right contact. Actions coast,left engine,main,right engine. Output JSON object keyed by condition. Values are arrays of candidates, each candidate a list of weight edits starting from base. Only edits allowed: {\"op\":\"input_affine\",\"scale\":[8 numbers],\"offset\":[8 numbers]} folds into first layer, {\"op\":\"output_affine\",\"scale\":[4 numbers],\"offset\":[4 numbers],\"permutation\":[0,1,2,3]} permutes output rows then scales and offsets logits. Omit unchanged fields. Return JSON only. For weak_main (75% main power), crosswind (wind 18 turbulence 1.5), compound (80% main power, gravity -11.5, wind 12 turbulence 1), give six different candidates EACH. Improve success while retaining nominal success within 5 percentage points. Also include one candidate for mirrored_thrusters (side actions swapped, exempt from nominal constraint)."
+      }
+    ],
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "max_tokens": 32768
+  },
+  "model": "naive-n0.5-flash",
+  "usage": {
+    "completion_tokens": 11564,
+    "prompt_tokens": 291,
+    "total_tokens": 11855,
+    "completion_tokens_details": {
+      "reasoning_tokens": 9307,
+      "text_tokens": 2257
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    }
+  },
+  "content": "\n\n{\n  \"weak_main\": [\n    [\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.5, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 1.0, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"output_affine\", \"scale\": [1, 0.8, 1, 0.8], \"offset\": [0, 0, 0.5, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1, 1.2, 1, 1, 1, 1], \"offset\": [0, 0, 0, -0.2, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.4, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1, 1.3, 1, 1, 1, 1], \"offset\": [0, 0, 0, -0.3, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.6, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1, 1.1, 1, 0.8, 1, 1], \"offset\": [0, 0, 0, -0.1, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.3, 0], \"permutation\": [0, 1, 2, 3]}\n    ]\n  ],\n  \"crosswind\": [\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.2, 1, 1.1, 0.9, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.3, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.4, 1, 1.2, 0.8, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.2, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.2, 1, 1.0, 0.7, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.4, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.1, 1, 1.3, 0.9, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.5, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.3, 1, 1.1, 0.6, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0.2, 0.3, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.3, 1, 1.1, 0.6, 1, 1], \"offset\": [0, 0, 0, 0, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.3, 0.2], \"permutation\": [0, 1, 2, 3]}\n    ]\n  ],\n  \"compound\": [\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.2, 1.2, 1.1, 0.8, 1, 1], \"offset\": [0, 0, 0, -0.1, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.5, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.3, 1.3, 1.1, 0.7, 1, 1], \"offset\": [0, 0, 0, -0.2, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.7, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.2, 1.1, 1.2, 0.9, 1, 1], \"offset\": [0, 0, 0, -0.1, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.4, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.4, 1.4, 1.0, 0.6, 1, 1], \"offset\": [0, 0, 0, -0.3, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.6, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.2, 1.2, 1.0, 0.8, 1, 1], \"offset\": [0, 0, 0, -0.2, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.8, 0], \"permutation\": [0, 1, 2, 3]}\n    ],\n    [\n      {\"op\": \"input_affine\", \"scale\": [1, 1, 1.3, 1.3, 1.2, 0.7, 1, 1], \"offset\": [0, 0, 0, -0.1, 0, 0, 0, 0]},\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0.5, 0], \"permutation\": [0, 1, 2, 3]}\n    ]\n  ],\n  \"mirrored_thrusters\": [\n    [\n      {\"op\": \"output_affine\", \"scale\": [1, 1, 1, 1], \"offset\": [0, 0, 0, 0], \"permutation\": [0, 3, 2, 1]}\n    ]\n  ]\n}"
+}
