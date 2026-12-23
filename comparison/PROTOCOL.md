@@ -1,0 +1,9 @@
+# Does the search improve on the first proposal?
+
+Analysis plan frozen before running the new evaluation. This is a retrospective comparison of existing searches. Their previous results are known.
+
+Use all three changed environments in the original success-guided GPT-OSS-120B run 0 and the single interactive Naive-N0.5-Flash run. Exclude the separate reversal, batched interface, other seeds and return objective. Both editors started from the same PPO actor, prompts and development episodes. Allow 12 proposals and 28 turns. Invalid edits spend a slot. Each edit starts from the original. The sampling backends differ. GPT-OSS used seeded JSON mode and high reasoning effort. Flash streamed without a sampling seed and omitted timing in tool feedback.
+
+For every prefix of 1 through 12 proposals, use only the original 64 development starts to rank candidates. Include the unedited actor. Reject any candidate that loses more than five percentage points of nominal success versus the original. Maximize changed-condition landings, then nominal landings, then prefer the earlier proposal with the original first. No approval threshold. This measures quality of the search incumbent, not deployment approval. Freeze the choices and actor digests before scoring.
+
+Run each distinct incumbent and the base on seeds 910000–911023, paired by seed under changed and nominal dynamics. The primary outcome is the change in held-out landing rate at budget 12 versus budget 1 per editor and environment. Also report versus base, head-to-head differences and nominal retention. Report descriptive paired percentile bootstrap intervals (20,000 draws), conditional on the retained searches. No selection on test episodes. A search prefix measures the value of the extra proposals and selection together. It does not isolate the effect of feedback or estimate repeatability across model samples.
