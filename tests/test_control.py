@@ -9,8 +9,8 @@ pytest.importorskip("gymnasium")
 
 import gymnasium.envs.box2d.lunar_lander as lunar
 
-from policy_surgery import campaign
-from policy_surgery.campaign import Budget, Search, scripted
+from policy_surgery.experiments.deployment import campaign
+from policy_surgery.experiments.deployment.campaign import Budget, Search, scripted
 from policy_surgery.policy import SHAPES, Policy, apply_ops
 from policy_surgery.world import CONDITIONS, engine_power, episode
 

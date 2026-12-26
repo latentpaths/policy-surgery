@@ -3,7 +3,8 @@
 import hashlib
 import json
 
-from policy_surgery import analysis, io
+from policy_surgery import io
+from policy_surgery.experiments.deployment import analysis
 
 
 def test_historical_absolute_checkpoint_paths_resolve_to_this_checkout(tmp_path, monkeypatch):
@@ -11,7 +12,7 @@ def test_historical_absolute_checkpoint_paths_resolve_to_this_checkout(tmp_path,
     path = io.checkpoint_path(
         "/another-machine/home/private/results/campaign/search/run/candidates/00.npz"
     )
-    assert path == tmp_path / "results/campaign/search/run/candidates/00.npz"
+    assert path == tmp_path / "experiments/deployment/campaign/search/run/candidates/00.npz"
 
 
 def test_article_numbers_recompute_from_frozen_episodes():

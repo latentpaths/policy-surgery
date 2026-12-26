@@ -22,10 +22,10 @@ dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
 policy-surgery = "policy_surgery.cli:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["policy_surgery"]
+packages = ["src/policy_surgery"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/policy_surgery", "/tests", "/README.md", "/LICENSE", "/NOTICE.md", "/CITATION.cff", "/pyproject.toml", "/uv.lock"]
+include = ["/src", "/tests", "/README.md", "/LICENSE", "/NOTICE.md", "/CITATION.cff", "/pyproject.toml", "/uv.lock"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

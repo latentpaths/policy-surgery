@@ -11,13 +11,20 @@ Does seeing earlier rollout scores help a language model repair a LunarLander PP
 
 Across 36 pairs, feedback won 12, lost 13 and tied 11. The average change was −0.66 percentage points. The central 95% of an exploratory resampling of search repeats ranged from −1.42 to +0.09 points. These runs give little evidence of a consistent benefit from showing scores. They do not establish a general ranking of the editors.
 
-[Control protocol](feedback/PROTOCOL.md) · [Results](feedback/summary.json) · [Reproduction](feedback/README.md) · [Terms](NOTICE.md)
+[Control protocol](experiments/feedback-control/PROTOCOL.md) · [Results](experiments/feedback-control/summary.json) · [Reproduction](experiments/feedback-control/README.md) · [All experiments](experiments/README.md) · [Terms](NOTICE.md)
+
+## Repository layout
+
+- `src/policy_surgery/` — shared simulator, policy ops, evaluation, acceptance gates, rendering, and unified `policy-surgery` CLI; experiment runners live under `src/policy_surgery/experiments/`.
+- `experiments/` — immutable retained evidence and protocols organized by experiment (`feedback-control/`, `search-comparison/`, `flash-interface/`, `deployment/`).
+- `output/` — gitignored destination for reconstructed weights, fresh replays, analyses, figures, and videos.
+- `tests/` — offline verification and regression suite.
 
 ## Earlier interactive search
 
 How much do eleven more experiments buy? GPT-OSS-120B and Naive-N0.5-Flash each proposed twelve edits to the same pretrained LunarLander PPO actor per environment. Both could inspect tensor rows and see rollout feedback. The actor flies alone.
 
-[Analysis plan](comparison/PROTOCOL.md) · [Frozen selections](comparison/choices.json) · [Paired episodes](comparison/episodes.json) · [Intervals](comparison/summary.json) · [Terms](NOTICE.md)
+[Analysis plan](experiments/search-comparison/PROTOCOL.md) · [Frozen selections](experiments/search-comparison/choices.json) · [Paired episodes](experiments/search-comparison/episodes.json) · [Intervals](experiments/search-comparison/summary.json) · [Terms](NOTICE.md)
 
 Each arrow compares the actor selected after one proposal with the actor selected after twelve. Each count uses the same 1,024 new test seeds.
 
@@ -36,23 +43,23 @@ Run from the repository root with Python 3.12 and uv. Downloading the pinned act
 ```sh
 uv sync --frozen --extra weights
 uv run --extra weights policy-surgery weights
-uv run python -m flash.interactive output/search-replay
-uv run python -m comparison.run freeze output/matched output/search-replay
-cmp comparison/choices.json output/matched/choices.json
-uv run python -m comparison.run test output/matched
-cmp comparison/episodes.json output/matched/episodes.json
-cmp comparison/summary.json output/matched/summary.json
-uv run python -m flash.contact output/search-replay
-uv run python -m comparison.export output/article
+uv run policy-surgery flash interactive output/search-replay
+uv run policy-surgery comparison freeze output/matched output/search-replay
+cmp experiments/search-comparison/choices.json output/matched/choices.json
+uv run policy-surgery comparison test output/matched
+cmp experiments/search-comparison/episodes.json output/matched/episodes.json
+cmp experiments/search-comparison/summary.json output/matched/summary.json
+uv run policy-surgery flash contact output/search-replay
+uv run policy-surgery comparison export output/article
 ```
 
-The freeze step checks all 72 proposals against the [GPT-OSS transcripts](results/control-objective-comparison-v1/search/) and [Flash responses](flash/records/interactive/) and checks each valid actor digest. Two invalid GPT-OSS edits consumed slots. The evaluation stores one success indicator per seed in ascending order under changed and normal dynamics. The export command uses ffmpeg and the retained records. It selects the first crosswind episode for each editor where only that editor’s policy landed.
+The freeze step checks all 72 proposals against the [GPT-OSS transcripts](experiments/deployment/control-objective-comparison-v1/search/) and [Flash responses](experiments/flash-interface/records/interactive/) and checks each valid actor digest. Two invalid GPT-OSS edits consumed slots. The evaluation stores one success indicator per seed in ascending order under changed and normal dynamics. The export command uses ffmpeg and the retained records. It selects the first crosswind episode for each editor where only that editor’s policy landed.
 
 NaiveAI provided API credits for N0.5 Flash.
 
 ## Earlier experiments
 
-The [original deployment study](results/REPORT.md) and [Flash interface experiments](flash/README.md) used separate approval rules. The comparison above evaluates the search paths directly.
+The [original deployment study](experiments/deployment/REPORT.md) and [Flash interface experiments](experiments/flash-interface/README.md) used separate approval rules. The comparison above evaluates the search paths directly.
 
 <details>
 <summary>Original deployment results, reproduction and research tools</summary>
@@ -144,7 +151,7 @@ The success objective also targets original-dynamics retention. Auxiliary contro
 bring the original campaign to 36 runs; all controls and failures are retained.
 
 | Phase | Episodes | Seeds |
-| --- | ---: | --- |
+| --- | ---: | ---: |
 | Development | 64 | 50000–50063 |
 | Selection | 64 | 60000–60063 |
 | Approval | 256 | 61000–61255 |
@@ -157,20 +164,22 @@ lower bound ≥−5 pp, using 20,000 paired resamples and Bonferroni alpha 0.05/
 Rejection deploys the base policy. Final intervals are unadjusted; shared episode
 seeds are not independent replications across policies.
 
-Exact settings, prompts, edits, decisions, and episodes live in `results/`.
-`results/provenance/` preserves source bytes authenticated by the acquisition
-manifest. Historical reports describe earlier campaigns and retain their original names
-and conclusions: [Completion analysis](results/REPORT.md),
-[Objective campaign](results/control-objective-comparison-v1/REPORT.md),
-and [Approval and final test](results/control-objective-comparison-gate-v1/REPORT.md).
+Exact settings, prompts, edits, decisions, and episodes live in
+`experiments/deployment/`. `experiments/deployment/provenance/` preserves source
+bytes authenticated by the acquisition manifest. Historical reports describe
+earlier campaigns and retain their original names and conclusions:
+[Completion analysis](experiments/deployment/REPORT.md),
+[Objective campaign](experiments/deployment/control-objective-comparison-v1/REPORT.md),
+and [Approval and final test](experiments/deployment/control-objective-comparison-gate-v1/REPORT.md).
 Use the results above and `policy-surgery reproduce` for the current account.
 
 ### Retained article artifacts
 
-[`article-assets/`](docs/article-assets/) preserves the editable
-[completion-effects](docs/article-assets/completion-effects.svg) and
-[paired-outcomes](docs/article-assets/paired-outcomes.svg) figures, plus the
-[Reversal replay](docs/article-assets/reversal-llm.json) used by the
+[`experiments/deployment/article-assets/`](experiments/deployment/article-assets/)
+preserves the editable
+[completion-effects](experiments/deployment/article-assets/completion-effects.svg) and
+[paired-outcomes](experiments/deployment/article-assets/paired-outcomes.svg) figures, plus the
+[Reversal replay](experiments/deployment/article-assets/reversal-llm.json) used by the
 website's two-policy demo. These exact exports were moved from the website on
 10 November 2026. The JSON records both actor hashes and episode traces; it is
 an illustrative replay, separate from the 256-start evaluation. Regenerated
@@ -184,12 +193,13 @@ images, videos, and posters.
 ```sh
 uv sync --frozen --group dev
 uv run pytest -q
-uv run ruff check policy_surgery tests
-uv run ruff format --check policy_surgery tests
+uv run ruff check src tests
+uv run ruff format --check src tests
 ```
 
-`policy_surgery/` holds the code, `tests/` the checks, and `results/` the retained
-evidence. Generated outputs, weights, new runs, and author tooling stay ignored.
+`src/policy_surgery/` holds the code, `tests/` the checks, and `experiments/` the
+retained evidence. Generated outputs, weights, new runs, and author tooling stay
+ignored.
 
 Code: MIT. Author-created records and media: CC BY 4.0. See [NOTICE.md](NOTICE.md)
 and [CITATION.cff](CITATION.cff).

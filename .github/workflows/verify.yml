@@ -13,8 +13,8 @@ jobs:
           uv sync --frozen --python 3.12 --group dev
       - name: Test and reproduce without credentials or inference
         run: |
-          uv run ruff check policy_surgery comparison feedback tests
-          uv run ruff format --check policy_surgery comparison feedback tests
+          uv run ruff check src tests
+          uv run ruff format --check src tests
           uv run --group dev python -m pytest -q
           uv run policy-surgery verify
           uv run policy-surgery reproduce
