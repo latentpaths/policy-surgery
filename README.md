@@ -48,7 +48,7 @@ uv run python -m comparison.export output/article
 
 The freeze step checks all 72 proposals against the [GPT-OSS transcripts](results/control-objective-comparison-v1/search/) and [Flash responses](flash/records/interactive/) and checks each valid actor digest. Two invalid GPT-OSS edits consumed slots. The evaluation stores one success indicator per seed in ascending order under changed and normal dynamics. The export command uses ffmpeg and the retained records. It selects the first crosswind episode for each editor where only that editor’s policy landed.
 
-NaiveAI paid for the collaboration and supplied Flash API credits.
+NaiveAI provided API credits for N0.5 Flash.
 
 ## Earlier experiments
 
